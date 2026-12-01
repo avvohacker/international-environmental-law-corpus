@@ -2,7 +2,7 @@
   "checks": [
     {
       "check": "schema",
-      "detail": "5 instrument records and 4 acquisitions validated",
+      "detail": "5 instrument records and 5 acquisitions validated",
       "ok": true
     },
     {
@@ -22,7 +22,7 @@
     },
     {
       "check": "acquisitions match the files they describe",
-      "detail": "3 stored originals hashed and compared, 1 declared not stored with a reason",
+      "detail": "4 stored originals hashed and compared, 1 declared not stored with a reason",
       "ok": true
     },
     {
@@ -34,7 +34,7 @@
   "counts": {
     "instruments": 5,
     "paragraphs": 184,
-    "stored_originals": 3,
+    "stored_originals": 4,
     "text_characters": 157012,
     "units": 410,
     "versions": 4

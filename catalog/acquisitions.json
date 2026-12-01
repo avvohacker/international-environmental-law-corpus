@@ -1,80 +1,99 @@
 [
   {
+    "accessed": "2026-12-01",
+    "bytes": 660430,
+    "http_status": 200,
+    "id": "basel-decision-iii-1-1995",
+    "instrument_ids": [
+      "basel-ban-amendment-1995"
+    ],
+    "local_path": null,
+    "media_type": "application/pdf",
+    "note": "Registered but not stored: both pages extract zero characters under pypdf 6.1.1, so the scan is not a citable text and its operative words are cited from the consolidated Convention instead.",
+    "publisher": "Secretariat of the Basel Convention (UNEP)",
+    "rights_note": "Official document of the Secretariat. Not stored because it carries no machine-readable text.",
+    "rights_status": "public_official_text",
+    "sha256": "4184fb2c4ef7d17e8e15eb25944296a08d58268d11289d28466922544cedcc54",
+    "stored": false,
+    "title": "Decision III/1: Amendment to the Basel Convention (Ban Amendment)",
+    "url": "https://www.basel.int/Portals/4/download.aspx?d=UNEP-CHW-COP.3-BC-III-1.English.pdf"
+  },
+  {
+    "accessed": "2026-12-01",
+    "bytes": 1400442,
+    "http_status": 200,
     "id": "unep-chw-convtext-2025-en",
     "instrument_ids": [
       "basel-convention-1989",
       "basel-protocol-liability-1999",
       "basel-ban-amendment-1995"
     ],
-    "url": "https://www.basel.int/Portals/4/download.aspx?e=UNEP-CHW-IMPL-CONVTEXT-2025.English.pdf",
-    "publisher": "Secretariat of the Basel Convention (UNEP)",
-    "title": "Basel Convention on the Control of Transboundary Movements of Hazardous Wastes and their Disposal; Protocol on Liability and Compensation - Text and Annexes, revised in 2025",
-    "accessed": "2026-12-01",
-    "http_status": 200,
-    "bytes": 1400442,
-    "sha256": "5359f3c31ec537e5afcd28273d7441d710f65ff4b36f4accd74ee7a59d98b75b",
-    "media_type": "application/pdf",
     "local_path": "sources/unep-chw-convtext-2025-en/UNEP-CHW-IMPL-CONVTEXT-2025.English.pdf",
-    "stored": true,
-    "rights_status": "reuse_permitted",
+    "media_type": "application/pdf",
+    "note": "English booklet of 95 pages, UNEP/BRS/2025/5/Rev.1, printed October 2026. One acquisition feeds three instruments: the Convention (pages 6-31 and 34-74), the Protocol (pages 75-93) and the Ban Amendment (read through the consolidated Article 4A and Annex VII).",
+    "publisher": "Secretariat of the Basel Convention (UNEP)",
     "rights_note": "Booklet terms: reproduction in whole or in part for educational and non-profit purposes is permitted without special permission provided the source is acknowledged; resale and other commercial use require prior written permission from the Secretariat. Copyright remains with the Secretariat.",
-    "note": "English booklet of 95 pages, UNEP/BRS/2025/5/Rev.1, printed October 2026. One acquisition feeds three instruments: the Convention (pages 6-31 and 34-74), the Protocol (pages 75-93) and the Ban Amendment (read through the consolidated Article 4A and Annex VII)."
+    "rights_status": "reuse_permitted",
+    "sha256": "5359f3c31ec537e5afcd28273d7441d710f65ff4b36f4accd74ee7a59d98b75b",
+    "stored": true,
+    "title": "Basel Convention on the Control of Transboundary Movements of Hazardous Wastes and their Disposal; Protocol on Liability and Compensation - Text and Annexes, revised in 2025",
+    "url": "https://www.basel.int/Portals/4/download.aspx?e=UNEP-CHW-IMPL-CONVTEXT-2025.English.pdf"
   },
   {
+    "accessed": "2026-12-01",
+    "bytes": 118741,
+    "http_status": 200,
     "id": "unep-chw-cop14-bc-14-12-en",
     "instrument_ids": [
       "cop-decision-bc-14-12-2019"
     ],
-    "url": "https://www.basel.int/Portals/4/download.aspx?d=UNEP-CHW-COP.14-BC-14-12.English.pdf",
-    "publisher": "Secretariat of the Basel Convention (UNEP)",
-    "title": "BC-14/12: Amendments to Annexes II, VIII and IX to the Basel Convention",
-    "accessed": "2026-12-01",
-    "http_status": 200,
-    "bytes": 118741,
-    "sha256": "e68971ea84f3857eb85594b55c5472c5fc4da4372e4bc035400dc44ca222e87c",
-    "media_type": "application/pdf",
     "local_path": "sources/unep-chw-cop14-bc-14-12-en/UNEP-CHW-COP.14-BC-14-12.English.pdf",
-    "stored": true,
-    "rights_status": "public_official_text",
+    "media_type": "application/pdf",
+    "note": "Two pages, English. The day of adoption is not printed in the document; the year is recorded from the booklet's introduction.",
+    "publisher": "Secretariat of the Basel Convention (UNEP)",
     "rights_note": "Official document of the Secretariat, stored unaltered. Reuse beyond reading follows the Secretariat's terms.",
-    "note": "Two pages, English. The day of adoption is not printed in the document; the year is recorded from the booklet's introduction."
+    "rights_status": "public_official_text",
+    "sha256": "e68971ea84f3857eb85594b55c5472c5fc4da4372e4bc035400dc44ca222e87c",
+    "stored": true,
+    "title": "BC-14/12: Amendments to Annexes II, VIII and IX to the Basel Convention",
+    "url": "https://www.basel.int/Portals/4/download.aspx?d=UNEP-CHW-COP.14-BC-14-12.English.pdf"
   },
   {
+    "accessed": "2026-12-01",
+    "bytes": 151747,
+    "http_status": 200,
     "id": "unep-chw-cop17-bc-17-15-en",
     "instrument_ids": [
       "cop-decision-bc-17-15-2025"
     ],
-    "url": "https://www.basel.int/Portals/4/download.aspx?d=UNEP-CHW-COP.17-BC-17-15.English.pdf",
-    "publisher": "Secretariat of the Basel Convention (UNEP)",
-    "title": "BC-17/15: Amendment to Annex IV to the Basel Convention",
-    "accessed": "2026-12-01",
-    "http_status": 200,
-    "bytes": 151747,
-    "sha256": "5a0d83a3989221625ee18217a628070d3ee4c24636e697797f8e6fd5fa7f4ed0",
-    "media_type": "application/pdf",
     "local_path": "sources/unep-chw-cop17-bc-17-15-en/UNEP-CHW-COP.17-BC-17-15.English.pdf",
-    "stored": true,
-    "rights_status": "public_official_text",
+    "media_type": "application/pdf",
+    "note": "Two pages, English. Fixes 1 January 2030 as the date on which the Annex IV replacement becomes effective.",
+    "publisher": "Secretariat of the Basel Convention (UNEP)",
     "rights_note": "Official document of the Secretariat, stored unaltered. Reuse beyond reading follows the Secretariat's terms.",
-    "note": "Two pages, English. Fixes 1 January 2030 as the date on which the Annex IV replacement becomes effective."
+    "rights_status": "public_official_text",
+    "sha256": "5a0d83a3989221625ee18217a628070d3ee4c24636e697797f8e6fd5fa7f4ed0",
+    "stored": true,
+    "title": "BC-17/15: Amendment to Annex IV to the Basel Convention",
+    "url": "https://www.basel.int/Portals/4/download.aspx?d=UNEP-CHW-COP.17-BC-17-15.English.pdf"
   },
   {
-    "id": "basel-decision-iii-1-1995",
-    "instrument_ids": [
-      "basel-ban-amendment-1995"
-    ],
-    "url": "https://www.basel.int/Portals/4/download.aspx?d=UNEP-CHW-COP.3-BC-III-1.English.pdf",
-    "publisher": "Secretariat of the Basel Convention (UNEP)",
-    "title": "Decision III/1: Amendment to the Basel Convention (Ban Amendment)",
     "accessed": "2026-12-01",
+    "bytes": 335860,
     "http_status": 200,
-    "bytes": 660430,
-    "sha256": "4184fb2c4ef7d17e8e15eb25944296a08d58268d11289d28466922544cedcc54",
+    "id": "unep-chw-cop17-inf5-2025-en",
+    "instrument_ids": [
+      "basel-convention-1989"
+    ],
+    "local_path": "sources/unep-chw-cop17-inf5-2025-en/UNEP-CHW.17-INF-5.English.pdf",
     "media_type": "application/pdf",
-    "local_path": null,
-    "stored": false,
-    "rights_status": "public_official_text",
-    "rights_note": "Official document of the Secretariat. Not stored because it carries no machine-readable text.",
-    "note": "Registered but not stored: both pages extract zero characters under pypdf 6.1.1, so the scan is not a citable text and its operative words are cited from the consolidated Convention instead."
+    "note": "The annex is a table by coordinates: Party / Basel / Rotterdam / Stockholm.",
+    "publisher": "Secretariat of the Basel, Rotterdam and Stockholm Conventions (UNEP)",
+    "rights_note": "Official Secretariat note distributed to the Conference of the Parties; read here for the party table and stored unaltered to keep the table verifiable against its source.",
+    "rights_status": "reuse_permitted",
+    "sha256": "ee4105cb6fa764c20e722d25762ee294f24e953802e0babeeca31c4f2d86e87d",
+    "stored": true,
+    "title": "Status of Parties to the Basel, Rotterdam and Stockholm conventions as at 20 January 2025 (UNEP/CHW.17/INF/5, annex)",
+    "url": "https://www.basel.int/Portals/4/download.aspx?d=UNEP-CHW.17-INF-5.English.pdf"
   }
 ]

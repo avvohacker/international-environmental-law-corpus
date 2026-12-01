@@ -101,6 +101,14 @@ class CorpusTest(unittest.TestCase):
             self.assertEqual(recorded.strip("\n"), printed,
                              f"{spec['command']} no longer matches EXAMPLES.md")
 
+    def test_the_map_lists_every_party_it_claims(self):
+        import csv
+        rows = list(csv.DictReader((ROOT / "data" / "parties" / "basel-convention-1989.csv").open(encoding="utf-8")))
+        page = (ROOT / "site" / "map.html").read_text(encoding="utf-8")
+        self.assertEqual(191, sum(1 for row in rows if row["status"] == "party"))
+        for row in rows:
+            self.assertIn(row["name"].replace("&", "&amp;").replace("'", "&#x27;"), page, row["name"])
+
     # F12 ------------------------------------------------------------------
     def test_the_build_is_byte_identical(self):
         first, _, _ = build.generate(ROOT)
@@ -111,7 +119,7 @@ class CorpusTest(unittest.TestCase):
     def test_a_copy_elsewhere_builds_the_same_bytes(self):
         with tempfile.TemporaryDirectory() as tmp:
             copy = Path(tmp) / "corpus-copy"
-            for name in ("catalog", "corpus", "schema", "sources", "tools"):
+            for name in ("catalog", "corpus", "schema", "sources", "tools", "data"):
                 shutil.copytree(ROOT / name, copy / name,
                                 ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
             other, findings, _ = build.generate(copy)

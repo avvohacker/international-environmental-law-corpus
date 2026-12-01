@@ -19,6 +19,7 @@ test: build
 # The acquisition side: stored originals, extraction and segmentation.
 verify:
 	$(PY) tools/acquire.py --check
+	$(PY) tools/extract_parties.py --check
 	for id in $(shell $(PY) -c "import sys; sys.path.insert(0, 'tools'); import corpuslib as l; print(' '.join(r['id'] for r in l.load_instruments() if r['versions']))"); do \
 		$(PY) tools/extract_text.py $$id --check || exit 1; \
 		$(PY) tools/segment.py $$id --check || exit 1; \

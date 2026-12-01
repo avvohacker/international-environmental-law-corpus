@@ -9,7 +9,7 @@ A citable corpus of international environmental law: one record per instrument, 
 | Instruments | 5 |
 | Versions with text | 4 |
 | Citable units | 410 |
-| Stored originals | 3 |
+| Stored originals | 4 |
 | Languages stored | en |
 
 ## Instruments
