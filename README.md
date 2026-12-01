@@ -10,6 +10,11 @@ page. The first complete pathway is the Basel Convention family: the Convention 
 the Liability and Compensation Protocol, the Ban Amendment, and two decisions of the Conference of the
 Parties (plastic waste, 2019; Annex IV, 2025).
 
+The atlas also carries a [world map of the Parties to the Convention](site/map.html), drawn from the
+Secretariat's own party table (`UNEP/CHW.17/INF/5`, as at 20 January 2025) and from Natural Earth
+boundaries: 191 Parties and 2 signatories, with every entry the map cannot draw at 1:110m listed beside
+it rather than dropped.
+
 Everything below is generated or checked from committed inputs. The corpus is the product; the index,
 the views and the atlas are views of it.
 
@@ -49,6 +54,8 @@ official page, the character span, the hash of the reference text and the date o
 ```
 catalog/instruments/*.json   one record per instrument: the source of truth
 catalog/acquisitions.json    every original acquired: URL, date, bytes, SHA-256, reuse conditions
+data/parties/                the party table, one CSV per instrument, extracted from the note
+data/natural-earth/          country polygons for the map (public domain)
 schema/                      JSON Schema for records, acquisitions and units
 corpus/<id>/manifest.json    the files of one instrument, with roles, sizes and hashes
 corpus/<id>/versions/<v>/    text/<lang>.txt, pages.json, units.jsonl
@@ -87,6 +94,7 @@ committed generated file differs by one byte.
 python3 tools/acquire.py --check        # every stored original against its registered SHA-256
 python3 tools/extract_text.py <id> --check   # the reference text against a fresh extraction
 python3 tools/segment.py <id> --check        # the units against a fresh segmentation
+python3 tools/extract_parties.py --check     # the party table against a fresh extraction
 ```
 
 ## Acquisition and generation are separate

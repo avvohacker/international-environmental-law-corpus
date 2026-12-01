@@ -79,6 +79,10 @@ details.cite pre { background: var(--paper-deep); border: 1px solid var(--line);
 ul.gaps li { margin-bottom: 8px; max-width: 80ch; }
 footer.site { border-top: 1px solid var(--line); padding: 26px 0 40px; font-size: 0.82rem; color: var(--ink-soft); }
 footer.site p { max-width: 80ch; }
+.world { width: 100%; height: auto; border: 1px solid var(--line); background: #f4f1e7; margin: 18px 0 10px; }
+.world path { stroke: #fbfaf6; stroke-width: 0.6; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 0.86rem; color: var(--ink-soft); margin: 6px 0 0; }
+.legend i { display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
 .search-box { display: flex; gap: 10px; margin: 24px 0; }
 .search-box input { flex: 1; padding: 12px 14px; border: 1px solid var(--line); border-radius: 4px; font: inherit; background: #fff; }
 .search-box input:focus { outline: 2px solid var(--accent-soft); border-color: var(--accent); }

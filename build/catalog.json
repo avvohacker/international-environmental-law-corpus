@@ -2,6 +2,25 @@
   "acquisitions": [
     {
       "accessed": "2026-12-01",
+      "bytes": 660430,
+      "http_status": 200,
+      "id": "basel-decision-iii-1-1995",
+      "instrument_ids": [
+        "basel-ban-amendment-1995"
+      ],
+      "local_path": null,
+      "media_type": "application/pdf",
+      "note": "Registered but not stored: both pages extract zero characters under pypdf 6.1.1, so the scan is not a citable text and its operative words are cited from the consolidated Convention instead.",
+      "publisher": "Secretariat of the Basel Convention (UNEP)",
+      "rights_note": "Official document of the Secretariat. Not stored because it carries no machine-readable text.",
+      "rights_status": "public_official_text",
+      "sha256": "4184fb2c4ef7d17e8e15eb25944296a08d58268d11289d28466922544cedcc54",
+      "stored": false,
+      "title": "Decision III/1: Amendment to the Basel Convention (Ban Amendment)",
+      "url": "https://www.basel.int/Portals/4/download.aspx?d=UNEP-CHW-COP.3-BC-III-1.English.pdf"
+    },
+    {
+      "accessed": "2026-12-01",
       "bytes": 1400442,
       "http_status": 200,
       "id": "unep-chw-convtext-2025-en",
@@ -61,28 +80,28 @@
     },
     {
       "accessed": "2026-12-01",
-      "bytes": 660430,
+      "bytes": 335860,
       "http_status": 200,
-      "id": "basel-decision-iii-1-1995",
+      "id": "unep-chw-cop17-inf5-2025-en",
       "instrument_ids": [
-        "basel-ban-amendment-1995"
+        "basel-convention-1989"
       ],
-      "local_path": null,
+      "local_path": "sources/unep-chw-cop17-inf5-2025-en/UNEP-CHW.17-INF-5.English.pdf",
       "media_type": "application/pdf",
-      "note": "Registered but not stored: both pages extract zero characters under pypdf 6.1.1, so the scan is not a citable text and its operative words are cited from the consolidated Convention instead.",
-      "publisher": "Secretariat of the Basel Convention (UNEP)",
-      "rights_note": "Official document of the Secretariat. Not stored because it carries no machine-readable text.",
-      "rights_status": "public_official_text",
-      "sha256": "4184fb2c4ef7d17e8e15eb25944296a08d58268d11289d28466922544cedcc54",
-      "stored": false,
-      "title": "Decision III/1: Amendment to the Basel Convention (Ban Amendment)",
-      "url": "https://www.basel.int/Portals/4/download.aspx?d=UNEP-CHW-COP.3-BC-III-1.English.pdf"
+      "note": "The annex is a table by coordinates: Party / Basel / Rotterdam / Stockholm.",
+      "publisher": "Secretariat of the Basel, Rotterdam and Stockholm Conventions (UNEP)",
+      "rights_note": "Official Secretariat note distributed to the Conference of the Parties; read here for the party table and stored unaltered to keep the table verifiable against its source.",
+      "rights_status": "reuse_permitted",
+      "sha256": "ee4105cb6fa764c20e722d25762ee294f24e953802e0babeeca31c4f2d86e87d",
+      "stored": true,
+      "title": "Status of Parties to the Basel, Rotterdam and Stockholm conventions as at 20 January 2025 (UNEP/CHW.17/INF/5, annex)",
+      "url": "https://www.basel.int/Portals/4/download.aspx?d=UNEP-CHW.17-INF-5.English.pdf"
     }
   ],
   "counts": {
     "instruments": 5,
     "paragraphs": 184,
-    "stored_originals": 3,
+    "stored_originals": 4,
     "text_characters": 157012,
     "units": 410,
     "versions": 4

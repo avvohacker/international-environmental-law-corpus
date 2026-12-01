@@ -11,6 +11,7 @@ import html
 import re
 
 import corpuslib as lib  # noqa: E402
+import map_builder  # noqa: E402
 
 REPO = "https://github.com/avvohacker/international-environmental-law-corpus"
 
@@ -96,6 +97,10 @@ details.cite pre { background: var(--paper-deep); border: 1px solid var(--line);
 ul.gaps li { margin-bottom: 8px; max-width: 80ch; }
 footer.site { border-top: 1px solid var(--line); padding: 26px 0 40px; font-size: 0.82rem; color: var(--ink-soft); }
 footer.site p { max-width: 80ch; }
+.world { width: 100%; height: auto; border: 1px solid var(--line); background: #f4f1e7; margin: 18px 0 10px; }
+.world path { stroke: #fbfaf6; stroke-width: 0.6; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 0.86rem; color: var(--ink-soft); margin: 6px 0 0; }
+.legend i { display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
 .search-box { display: flex; gap: 10px; margin: 24px 0; }
 .search-box input { flex: 1; padding: 12px 14px; border: 1px solid var(--line); border-radius: 4px; font: inherit; background: #fff; }
 .search-box input:focus { outline: 2px solid var(--accent-soft); border-color: var(--accent); }
@@ -170,6 +175,48 @@ input.addEventListener("input", render);
 """
 
 
+def render_map(parties, geo, geo_sha: str, source) -> str:
+    layout = map_builder.state(parties, geo)
+    counts = map_builder.counts(parties)
+    drawn, undrawn = layout["drawn"], layout["undrawn"]
+    undrawn_rows = "".join(
+        f"<tr><td>{esc(row['name'])}</td><td>{esc(row['status'])}</td>"
+        f"<td>{esc(row['date'] or '—')}</td></tr>" for row in sorted(undrawn, key=lambda r: r["name"]))
+    party_rows = "".join(
+        f"<tr><td>{esc(row['name'])}</td><td>{esc(row['status'])}</td>"
+        f"<td>{esc(row['act'] or '—')}</td><td>{esc(row['date'] or '—')}</td></tr>"
+        for row in sorted(parties, key=lambda r: r["name"]))
+    body = f"""<div class="wrap">
+<p class="crumbs"><a href="index.html">Corpus</a> / Map</p>
+<h1>Parties to the Basel Convention</h1>
+<p class="lede">A world map of the {counts['parties']} Parties and {counts['signatories']} signatories
+recorded in the Secretariat's note as at 20 January 2025. Hover a country for its status and the
+date of the depositary notification.</p>
+
+<div class="legend">
+  <span><i style="background:#14563c"></i> Party — {counts['parties']}</span>
+  <span><i style="background:#8a4b12"></i> Signatory — {counts['signatories']}</span>
+  <span><i style="background:#e6e2d6"></i> No recorded act</span>
+</div>
+
+{map_builder.svg(parties, geo)}
+
+<p class="locator">Source: {esc(source['publisher'])} — <a href="{esc(source['url'])}">UNEP/CHW.17/INF/5</a>,
+annex, as at 20 January 2025 (SHA-256 <code>{esc(source['sha256'])}</code>).
+Boundaries: Natural Earth 1:110m countries, public domain (SHA-256 <code>{esc(geo_sha)}</code>).
+The date is the depositary notification, not the date the Convention entered into force for that Party.</p>
+
+<h2>Not drawn at this scale</h2>
+<p>{len(undrawn)} entries have no polygon in the 1:110m dataset — small States and the European Union.
+They are parties (or signatories) all the same, and they are listed here rather than left off the record.</p>
+<table class="record"><tr><th>Name</th><th>Status</th><th>Date</th></tr>{undrawn_rows}</table>
+
+<h2>Every entry in the note</h2>
+<table class="record"><tr><th>Name</th><th>Status</th><th>Act</th><th>Date</th></tr>{party_rows}</table>
+</div>"""
+    return page("Map — International environmental law corpus", body)
+
+
 def esc(value) -> str:
     return html.escape(str(value), quote=True)
 
@@ -204,6 +251,7 @@ def page(title: str, body: str) -> str:
     <nav class="site">
       <a href="index.html">Corpus</a>
       <a href="search.html">Search</a>
+      <a href="map.html">Map</a>
       <a href="{REPO}/blob/main/INDEX.md">Index (Markdown)</a>
       <a href="{REPO}/blob/main/build/units.jsonl">Units (JSONL)</a>
     </nav>
@@ -282,7 +330,7 @@ that the text layer could not separate from the body, an annex printed without i
     return page("International environmental law corpus", body)
 
 
-def render_instrument(record, versions, titles) -> str:
+def render_instrument(record, versions, titles, map_note: str = "") -> str:
     has_text = bool(versions)
 
     rows = [
@@ -395,6 +443,7 @@ below states what is missing and why.</p></section>""")
 
 <h2>Record</h2>
 <table class="record">{record_table}</table>
+{map_note}
 {relations}
 
 <h2>Checks recorded at verification</h2>
@@ -428,7 +477,7 @@ Results are units, and each one links to the instrument page at that unit's anch
     return page("Search — International environmental law corpus", body)
 
 
-def render_site(root, instruments, versions_units, stats, titles) -> dict:
+def render_site(root, instruments, versions_units, stats, titles, map_target=None) -> dict:
     outputs = {}
     outputs[root / "site" / "index.html"] = render_index(instruments, versions_units, stats)
     outputs[root / "site" / "search.html"] = render_search()
@@ -438,7 +487,8 @@ def render_site(root, instruments, versions_units, stats, titles) -> dict:
     rows = []
     for record in instruments:
         outputs[root / "site" / f"instrument-{record['id']}.html"] = \
-            render_instrument(record, versions_units.get(record["id"], []), titles)
+            render_instrument(record, versions_units.get(record["id"], []), titles,
+                              map_target[1] if map_target and map_target[0] == record["id"] else "")
         for version, units, text in versions_units.get(record["id"], []):
             for unit in units:
                 excerpt = re.sub(r"\s+", " ", unit["text"]).strip()
