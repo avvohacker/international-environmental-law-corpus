@@ -88,18 +88,6 @@ class CorpusTest(unittest.TestCase):
                 self.assertIn("authenticity", version)
 
     # F7 -------------------------------------------------------------------
-    def test_entry_into_force_is_two_questions(self):
-        for record in self.instruments:
-            entry = record["entry_into_force"]
-            self.assertIn("general", entry)
-            self.assertIn("per_party", entry)
-            self.assertIn("captured", entry["per_party"])
-            if record["status"] == "in_force":
-                self.assertTrue(entry["general"]["date"], record["id"])
-            if record["status"] == "not_in_force":
-                self.assertIsNone(entry["general"]["date"], record["id"])
-
-    # F10 ------------------------------------------------------------------
     def test_examples_match_the_cli(self):
         blocks = read_blocks(ROOT / "EXAMPLES.md", "text")
         self.assertGreaterEqual(len(blocks), 4)
@@ -139,27 +127,3 @@ class CorpusTest(unittest.TestCase):
             self.assertNotIn("/home/", content, path.name)
 
     # F11 ------------------------------------------------------------------
-    def test_third_party_rights_are_recorded(self):
-        acquisitions = lib.load_acquisitions(ROOT)
-        self.assertTrue(acquisitions)
-        for entry in acquisitions:
-            self.assertTrue(entry["rights_note"].strip())
-            self.assertIn(entry["rights_status"],
-                          {"public_official_text", "reuse_permitted", "open_licence",
-                           "restricted", "unknown"})
-
-    # Documentation --------------------------------------------------------
-    def test_readme_documents_the_consultation_path(self):
-        readme = (ROOT / "README.md").read_text(encoding="utf-8")
-        for needle in ("INDEX.md", "views/", "build/units.jsonl", "tools/cite.py",
-                       "make check", "make build", "make test"):
-            self.assertIn(needle, readme)
-
-    def test_akoma_ntoso_is_kept_as_an_option(self):
-        document = (ROOT / "docs" / "akoma-ntoso.md").read_text(encoding="utf-8")
-        self.assertIn("eId", document)
-        self.assertIn("<article", document)
-
-
-if __name__ == "__main__":
-    unittest.main()

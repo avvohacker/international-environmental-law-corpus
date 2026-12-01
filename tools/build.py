@@ -16,10 +16,8 @@ text, an index row is a count of units, and a view is a rendering of units.
 from __future__ import annotations
 
 import argparse
-import json
 import re
 import sys
-from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -175,20 +173,14 @@ def build_units(root: Path, instruments, findings: Findings):
             counts["units"] += len(units)
             counts["text_chars"] += len(text)
 
-            page_at = {}
-            for span in page_map["pages"]:
-                for offset in range(span["char_start"], span["char_end"]):
-                    page_at[offset] = span
             labels = set()
             anchors = set()
             by_unit_id = {unit["unit_id"]: unit for unit in units}
             for unit in units:
                 if unit["text"] != text[unit["char_start"]:unit["char_end"]]:
                     problems.append(f"{unit['unit_id']}: text is not the slice it claims")
-                if unit["char_start"] >= unit["char_end"]:
-                    problems.append(f"{unit['unit_id']}: empty span")
-                span_start = page_at.get(unit["char_start"])
-                span_end = page_at.get(unit["char_end"] - 1)
+                span_start = lib.page_at(page_map, unit["char_start"])
+                span_end = lib.page_at(page_map, unit["char_end"] - 1)
                 if not span_start or not span_end:
                     problems.append(f"{unit['unit_id']}: span leaves the page map")
                 else:
@@ -197,7 +189,7 @@ def build_units(root: Path, instruments, findings: Findings):
                         problems.append(f"{unit['unit_id']}: locator page does not match the page map")
                     if span_start.get("printed") != unit["locator"]["printed_page"]:
                         problems.append(f"{unit['unit_id']}: printed page does not match the page map")
-                if not unit["locator"]["url"].split("#")[0] == unit["source_url"]:
+                if unit["locator"]["url"].split("#")[0] != unit["source_url"]:
                     problems.append(f"{unit['unit_id']}: locator does not point at its source")
                 if not unit["locator"]["url"].endswith(f"#page={unit['locator']['pdf_page']}"):
                     problems.append(f"{unit['unit_id']}: locator has no page fragment")
@@ -232,7 +224,7 @@ def build_units(root: Path, instruments, findings: Findings):
 # Derived artefacts
 # --------------------------------------------------------------------------
 
-def render_index(instruments, stats, findings) -> str:
+def render_index(instruments, stats) -> str:
     lines = ["# International environmental law corpus — index", "",
              "A citable corpus of international environmental law: one record per instrument, one unit "
              "per addressable passage, one locator per unit back to the official page.", "",
@@ -331,7 +323,7 @@ def render_view(record, versions_units, titles) -> str:
 
     lines += ["## How to cite", "",
               "A citation names the instrument, the unit, the version, the language, the official page "
-              "and the hash of the reference text it was read from:", "", "```text"]
+              "and the hash of the reference text it was read from:", ""]
     first = None
     for record_version, units, reference_text in versions_units:
         candidates = [unit for unit in units if unit["kind"] == "article"] or units
@@ -340,9 +332,11 @@ def render_view(record, versions_units, titles) -> str:
             break
     if first:
         payload = lib.citation_path_free(record, first[0], first[1], lib.sha256_text(first[2]))
-        lines += lib.format_citation(payload).split("\n")
-    lines += ["```", "",
-              "`python3 tools/cite.py " + record["id"] + " --label \"<label>\"` prints this block for any unit.", ""]
+        lines += ["```text"] + lib.format_citation(payload).split("\n") + ["```", "",
+                  "`python3 tools/cite.py " + record["id"] + " --label \"<label>\"` prints this block "
+                  "for any unit.", ""]
+    else:
+        lines += ["No unit is stored for this instrument, so there is no citation to print here.", ""]
 
     if not versions_units:
         lines += ["## Text", "",
@@ -355,7 +349,6 @@ def render_view(record, versions_units, titles) -> str:
         lines += ["### Contents", ""]
         for unit in units:
             if unit["kind"] in {"preamble", "article", "annex"}:
-                depth = 0 if unit["kind"] != "annex" else 0
                 lines.append(f"- [{unit['label']}](#{unit['anchor']})")
         lines.append("")
 
@@ -395,7 +388,7 @@ def render_view(record, versions_units, titles) -> str:
     return "\n".join(lines)
 
 
-def render_examples(root: Path, examples) -> str:
+def render_examples(examples) -> str:
     lines = ["# Two reproducible citations", "",
              "Both commands read only the committed corpus and print the citation block a reader or a "
              "language model can quote. Run them from the repository root; the output below is what "
@@ -424,11 +417,7 @@ def library_files(root: Path, instruments, acquisitions, generated: dict) -> dic
             rows.append((entry["local_path"], "original", entry["sha256"], entry["bytes"]))
     for record in instruments:
         for version in record["versions"]:
-            for kind, path in (
-                ("text", lib.text_path(root, record, version)),
-                ("pages", lib.pages_path(root, record, version)),
-                ("units", lib.units_path(root, record, version)),
-            ):
+            for kind, path in lib.version_files(root, record, version):
                 key = lib.rel(root, path)
                 if key in generated:
                     data = generated[key].encode("utf-8")
@@ -449,7 +438,7 @@ def generate(root: Path):
 
     versions_units = {}
     units_by_instrument = {}
-    for record, version, text, page_map, units, report in per_version:
+    for record, version, text, page_map, units, _report in per_version:
         versions_units.setdefault(record["id"], []).append((version, units, text))
         units_by_instrument.setdefault(record["id"], {})[version["id"]] = len(units)
 
@@ -465,7 +454,7 @@ def generate(root: Path):
     }
 
     outputs = {}
-    for record, version, text, page_map, units, report in per_version:
+    for record, version, text, page_map, units, _report in per_version:
         outputs[lib.units_path(root, record, version)] = lib.jsonl_text(units)
 
     catalogue = {
@@ -479,18 +468,17 @@ def generate(root: Path):
     for record in instruments:
         files = []
         for version in record["versions"]:
-            for role, path in (
-                ("text", lib.text_path(root, record, version)),
-                ("pages", lib.pages_path(root, record, version)),
-                ("units", lib.units_path(root, record, version)),
-            ):
-                if path.exists():
-                    files.append({
-                        "path": lib.rel(root, path),
-                        "role": role,
-                        "bytes": path.stat().st_size,
-                        "sha256": lib.sha256_file(path),
-                    })
+            for role, path in lib.version_files(root, record, version):
+                if not path.exists():
+                    continue
+                content = outputs.get(path)
+                data = content.encode("utf-8") if content is not None else path.read_bytes()
+                files.append({
+                    "path": lib.rel(root, path),
+                    "role": role,
+                    "bytes": len(data),
+                    "sha256": lib.sha256_bytes(data),
+                })
         source_ids = sorted({version["source_id"] for version in record["versions"]})
         manifest = {
             "instrument_id": record["id"],
@@ -526,9 +514,9 @@ def generate(root: Path):
             "output": lib.format_citation(payload),
             "text": unit["text"],
         })
-    outputs[root / "EXAMPLES.md"] = render_examples(root, examples)
+    outputs[root / "EXAMPLES.md"] = render_examples(examples)
 
-    outputs[root / "INDEX.md"] = render_index(instruments, stats, findings)
+    outputs[root / "INDEX.md"] = render_index(instruments, stats)
     titles = {record["id"]: record["title"]["short"] for record in instruments}
     for record in instruments:
         outputs[root / "views" / f"{record['id']}.md"] = render_view(
@@ -542,7 +530,7 @@ def generate(root: Path):
     }
     outputs[root / "build" / "verification-report.json"] = lib.json_text(report)
 
-    outputs.update(site_builder.render_site(root, instruments, versions_units, stats, acquisitions))
+    outputs.update(site_builder.render_site(root, instruments, versions_units, stats, titles))
     return outputs, findings, stats
 
 

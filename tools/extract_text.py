@@ -52,7 +52,7 @@ def extract(root: Path, instrument: dict, version: dict):
             for line in raw.split("\n"):
                 match = header.match(line) if header else None
                 if match:
-                    printed = match.group(1) or match.group(2)
+                    printed = next((group for group in match.groups() if group), None)
                     continue
                 kept.append(line.rstrip())
             while kept and not kept[0].strip():

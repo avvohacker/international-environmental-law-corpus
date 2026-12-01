@@ -10,9 +10,9 @@ import hashlib
 import html
 import re
 
-REPO = "https://github.com/avvohacker/international-environmental-law-corpus"
+import corpuslib as lib  # noqa: E402
 
-import corpuslib as lib
+REPO = "https://github.com/avvohacker/international-environmental-law-corpus"
 
 STYLE = """\
 :root {
@@ -187,7 +187,7 @@ def paragraphs(text: str) -> str:
 ASSET_VERSION = hashlib.sha256((STYLE + SEARCH_JS).encode("utf-8")).hexdigest()[:10]
 
 
-def page(title: str, body: str, root: str = "") -> str:
+def page(title: str, body: str) -> str:
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -195,15 +195,15 @@ def page(title: str, body: str, root: str = "") -> str:
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="A citable corpus of international environmental law: instruments, articles, annex points and the official page each was read from.">
-<link rel="stylesheet" href="{root}assets/style.css?v={ASSET_VERSION}">
+<link rel="stylesheet" href="assets/style.css?v={ASSET_VERSION}">
 </head>
 <body>
 <header class="site">
   <div class="wrap">
-    <p class="brand"><a href="{root}index.html">International Environmental Law Corpus</a></p>
+    <p class="brand"><a href="index.html">International Environmental Law Corpus</a></p>
     <nav class="site">
-      <a href="{root}index.html">Corpus</a>
-      <a href="{root}search.html">Search</a>
+      <a href="index.html">Corpus</a>
+      <a href="search.html">Search</a>
       <a href="{REPO}/blob/main/INDEX.md">Index (Markdown)</a>
       <a href="{REPO}/blob/main/build/units.jsonl">Units (JSONL)</a>
     </nav>
@@ -225,12 +225,7 @@ def page(title: str, body: str, root: str = "") -> str:
 """
 
 
-def citation_block(instrument, version, unit, text_sha) -> str:
-    payload = lib.citation_path_free(instrument, version, unit, text_sha)
-    return lib.format_citation(payload)
-
-
-def render_index(instruments, versions_units, stats, acquisitions) -> str:
+def render_index(instruments, versions_units, stats) -> str:
     cards = []
     for record in instruments:
         versions = versions_units.get(record["id"], [])
@@ -284,10 +279,10 @@ text. The same index is committed as <a href="{REPO}/blob/main/build/units.jsonl
 a party-by-party entry into force that the Secretariat's client-side table did not expose, a note
 that the text layer could not separate from the body, an annex printed without its list.</p>
 </div>"""
-    return page("International environmental law corpus", body, root="")
+    return page("International environmental law corpus", body)
 
 
-def render_instrument(record, versions, stats) -> str:
+def render_instrument(record, versions, titles) -> str:
     has_text = bool(versions)
 
     rows = [
@@ -316,7 +311,7 @@ def render_instrument(record, versions, stats) -> str:
     if record["relations"]:
         items = "".join(
             f'<li><code>{esc(relation["relation"])}</code> → '
-            f'<a href="instrument-{esc(relation["id"])}.html">{esc(next((r["title"]["short"] for r in stats["all_instruments"] if r["id"] == relation["id"]), relation["id"]))}</a>'
+            f'<a href="instrument-{esc(relation["id"])}.html">{esc(titles.get(relation["id"], relation["id"]))}</a>'
             + (f' — {esc(relation["note"])}' if relation.get("note") else "") + "</li>"
             for relation in record["relations"])
         relations = f'<h2>Relations</h2><ul>{items}</ul>'
@@ -355,7 +350,7 @@ def render_instrument(record, versions, stats) -> str:
                 references = f'<p class="locator">Refers to: {links}</p>' if links else ""
             locator = unit["locator"]
             printed = locator.get("printed_page")
-            cite = citation_block(record, version, unit, text_sha)
+            cite = lib.format_citation(lib.citation_path_free(record, version, unit, text_sha))
             unit_html.append(f"""<article class="unit" id="{esc(unit['anchor'])}">
 <{tag}>{esc(unit['label'])}</{tag}>
 {heading}
@@ -420,7 +415,7 @@ below states what is missing and why.</p></section>""")
     return page(record["title"]["official"] + " — International environmental law corpus", body)
 
 
-def render_search(units_rows) -> str:
+def render_search() -> str:
     body = f"""<div class="wrap">
 <h1>Search every unit</h1>
 <p class="lede">Type an article number, an annex code, a word of a provision or a subject.
@@ -433,19 +428,17 @@ Results are units, and each one links to the instrument page at that unit's anch
     return page("Search — International environmental law corpus", body)
 
 
-def render_site(root, instruments, versions_units, stats, acquisitions) -> dict:
-    stats = dict(stats)
-    stats["all_instruments"] = instruments
+def render_site(root, instruments, versions_units, stats, titles) -> dict:
     outputs = {}
-    outputs[root / "site" / "index.html"] = render_index(instruments, versions_units, stats, acquisitions)
-    outputs[root / "site" / "search.html"] = render_search([])
+    outputs[root / "site" / "index.html"] = render_index(instruments, versions_units, stats)
+    outputs[root / "site" / "search.html"] = render_search()
     outputs[root / "site" / "assets" / "style.css"] = STYLE
     outputs[root / "site" / "assets" / "search.js"] = SEARCH_JS
 
     rows = []
     for record in instruments:
         outputs[root / "site" / f"instrument-{record['id']}.html"] = \
-            render_instrument(record, versions_units.get(record["id"], []), stats)
+            render_instrument(record, versions_units.get(record["id"], []), titles)
         for version, units, text in versions_units.get(record["id"], []):
             for unit in units:
                 excerpt = re.sub(r"\s+", " ", unit["text"]).strip()
