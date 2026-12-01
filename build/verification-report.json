@@ -1,0 +1,43 @@
+{
+  "checks": [
+    {
+      "check": "schema",
+      "detail": "5 instrument records and 4 acquisitions validated",
+      "ok": true
+    },
+    {
+      "check": "instrument identifiers are unique",
+      "detail": "5 records",
+      "ok": true
+    },
+    {
+      "check": "relations resolve and are reciprocal",
+      "detail": "8 relations",
+      "ok": true
+    },
+    {
+      "check": "records are internally consistent",
+      "detail": "sources, versions, dates and languages agree",
+      "ok": true
+    },
+    {
+      "check": "acquisitions match the files they describe",
+      "detail": "3 stored originals hashed and compared, 1 declared not stored with a reason",
+      "ok": true
+    },
+    {
+      "check": "units are exact slices with valid locators and anchors",
+      "detail": "410 units over 4 versions checked (157012 characters of reference text)",
+      "ok": true
+    }
+  ],
+  "counts": {
+    "instruments": 5,
+    "paragraphs": 184,
+    "stored_originals": 3,
+    "text_characters": 157012,
+    "units": 410,
+    "versions": 4
+  },
+  "errors": []
+}

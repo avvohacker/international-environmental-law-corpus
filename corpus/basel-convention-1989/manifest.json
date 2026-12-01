@@ -1,0 +1,27 @@
+{
+  "files": [
+    {
+      "bytes": 113340,
+      "path": "corpus/basel-convention-1989/versions/2025-revised/text/en.txt",
+      "role": "text",
+      "sha256": "ad130257af9d549eaf1b94986e66f6712a595fc6a0a327a3a0e7e433d32eb4f4"
+    },
+    {
+      "bytes": 7409,
+      "path": "corpus/basel-convention-1989/versions/2025-revised/pages.json",
+      "role": "pages",
+      "sha256": "6f1ead426c4b996feed6829d9275ad3b78d7fe770a4edac31c1fb3ecd12cf1d3"
+    },
+    {
+      "bytes": 506238,
+      "path": "corpus/basel-convention-1989/versions/2025-revised/units.jsonl",
+      "role": "units",
+      "sha256": "e4cc5037b412fd756324aeb78dd0ba27dbc3d5ecd267bddc74be7f42bee0bc9e"
+    }
+  ],
+  "instrument_id": "basel-convention-1989",
+  "primary_text": "text/en.txt",
+  "source_ids": [
+    "unep-chw-convtext-2025-en"
+  ]
+}

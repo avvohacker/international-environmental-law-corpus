@@ -1,0 +1,198 @@
+{
+  "id": "cop-decision-bc-17-15-2025",
+  "title": {
+    "official": "BC-17/15: Amendment to Annex IV to the Basel Convention",
+    "short": "BC-17/15 (Annex IV amendment)",
+    "english": "BC-17/15: Amendment to Annex IV to the Basel Convention",
+    "other": []
+  },
+  "aliases": [
+    "BC-17/15",
+    "Decision BC-17/15",
+    "Annex IV amendment 2025"
+  ],
+  "subjects": [
+    "hazardous-waste",
+    "disposal-operations",
+    "annex-amendment",
+    "waste-management"
+  ],
+  "category": "cop_decision",
+  "instrument_type": "decision",
+  "binding_status": "binding",
+  "status": "adopted",
+  "status_note": "Adopted on 9 May 2025 at the seventeenth meeting of the Conference of the Parties. The amendment it sets out becomes effective on 1 January 2030 and is not part of the 2025 consolidated text.",
+  "legal_form": {
+    "qualification": "mixed",
+    "rationale": "A decision of the Conference of the Parties replacing Annex IV to the Convention. It takes effect through Article 18(2)(b) and (c) of the Convention, which the decision itself cites: the Depositary communicates the adoption on 1 July 2029 so that the amendment becomes effective on 1 January 2030.",
+    "source_ids": [
+      "unep-chw-cop17-bc-17-15-en"
+    ]
+  },
+  "issuer": [
+    {
+      "name": "Conference of the Parties to the Basel Convention, seventeenth meeting",
+      "role": "issuer",
+      "url": "https://www.basel.int/TheConvention/ConferenceoftheParties/OverviewandMandate/tabid/1316/Default.aspx"
+    }
+  ],
+  "adoption": {
+    "body": "Conference of the Parties to the Basel Convention, seventeenth meeting",
+    "decision": "BC-17/15",
+    "date": "2025-05-09",
+    "place": null,
+    "source_ids": [
+      "unep-chw-cop17-bc-17-15-en",
+      "unep-chw-convtext-2025-en"
+    ]
+  },
+  "dates": {
+    "adopted": "2025-05-09",
+    "opened_for_signature": null,
+    "entered_into_force": "2030-01-01",
+    "verified_on": "2026-12-01",
+    "notes": "Adopted on 9 May 2025, a date printed in the Secretariat's note in the 2025 booklet ('By decision BC-17/15 of 9 May 2025'). The decision itself fixes 1 January 2030 as the date on which the amendment becomes effective."
+  },
+  "entry_into_force": {
+    "general": {
+      "date": "2030-01-01",
+      "rule": "Depositary communication on 1 July 2029; the amendment becomes effective on 1 January 2030 under Article 18(2)(b) and (c).",
+      "basis_unit": "basel-convention-1989--2025-revised--a18",
+      "source_ids": [
+        "unep-chw-cop17-bc-17-15-en"
+      ]
+    },
+    "per_party": {
+      "rule": "Tacit acceptance applies to every Party; a Party that notifies an objection within six months of the communication is not bound.",
+      "basis_unit": "basel-convention-1989--2025-revised--a18",
+      "captured": false,
+      "note": "No per-Party application date exists before the communication and none is asserted.",
+      "source_ids": [
+        "unep-chw-cop17-bc-17-15-en"
+      ]
+    },
+    "notes": "The date is prospective: it is the date the decision itself fixes, not a date that has occurred."
+  },
+  "parties": {
+    "act": "resolution",
+    "as_of": "2026-12-01",
+    "summary": "Adopted by the Parties; no signature or ratification is recorded for a decision.",
+    "counts": {},
+    "entries": [],
+    "reservations": [],
+    "declarations": [],
+    "unknowns": [
+      "Objections that may be notified after the Depositary's communication are not captured."
+    ],
+    "source_ids": [
+      "unep-chw-cop17-bc-17-15-en"
+    ]
+  },
+  "languages": {
+    "authentic": [
+      "en"
+    ],
+    "stored": [
+      "en"
+    ],
+    "translations": [],
+    "note": "Only the English text of the decision was acquired.",
+    "source_ids": [
+      "unep-chw-cop17-bc-17-15-en"
+    ],
+    "locator": "The stored PDF is the English text."
+  },
+  "versions": [
+    {
+      "id": "2025",
+      "label": "Decision BC-17/15, English text as issued",
+      "date": "2025",
+      "publication": "UNEP/CHW.17/13/Add.1 (cited in the decision's own footnote 1)",
+      "incorporates": "The decision as adopted; no later amendment.",
+      "languages": [
+        "en"
+      ],
+      "source_id": "unep-chw-cop17-bc-17-15-en",
+      "text_file": "text/en.txt",
+      "authenticity": {
+        "status": "official_issue",
+        "note": "The stored PDF is the Secretariat's English issue of the decision."
+      },
+      "extraction": {
+        "tool": "pypdf 6.1.1",
+        "ranges": [
+          {
+            "from": 1,
+            "to": 2
+          }
+        ],
+        "note": "Two pages, extracted whole. Paragraph 1 contains the replacement Annex IV in full, from 'A. Operations which do not lead to...' to the final R14 entry."
+      },
+      "segmentation": {
+        "mode": "numbered",
+        "prefix": "BC-17/15",
+        "paragraph_heading": "^(?P<number>\\d{1,2})\\.\\s+"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "unep-chw-cop17-bc-17-15-en",
+      "kind": "official_primary",
+      "publisher": "Secretariat of the Basel Convention (UNEP)",
+      "url": "https://www.basel.int/Portals/4/download.aspx?d=UNEP-CHW-COP.17-BC-17-15.English.pdf",
+      "accessed": "2026-12-01",
+      "http_status": 200,
+      "language": "en",
+      "sha256": "5a0d83a3989221625ee18217a628070d3ee4c24636e697797f8e6fd5fa7f4ed0",
+      "local_path": "sources/unep-chw-cop17-bc-17-15-en/UNEP-CHW-COP.17-BC-17-15.English.pdf",
+      "note": "Official English text of decision BC-17/15, two pages, stored unaltered."
+    }
+  ],
+  "rights": {
+    "status": "public_official_text",
+    "licence": "UNEP Secretariat document",
+    "note": "Official document of the Secretariat, stored unaltered; reuse beyond reading follows the Secretariat's terms.",
+    "url": "https://www.basel.int/TheConvention/ConferenceoftheParties/ReportsandDecisions/tabid/1318/Default.aspx"
+  },
+  "verification": {
+    "level": "metadata_verified",
+    "checks": [
+      {
+        "check": "Decision text read.",
+        "date": "2026-12-01",
+        "result": "Paragraph 1 replaces Annex IV in its entirety (Sections A and B, operations D1-D15 and R1-R14); paragraph 2 requests the Depositary to communicate the adoption on 1 July 2029 so that the amendment becomes effective on 1 January 2030."
+      },
+      {
+        "check": "Adoption date checked against the Convention's own publication.",
+        "date": "2026-12-01",
+        "result": "The 2025 booklet's Secretariat note under Annex IV reads 'By decision BC-17/15 of 9 May 2025'."
+      },
+      {
+        "check": "Relationship to the stored consolidated text.",
+        "date": "2026-12-01",
+        "result": "The booklet states that its text does not reflect the amendment adopted by decision BC-17/15; the corpus keeps the two apart."
+      }
+    ],
+    "notes": "The amendment is prospective; a citation to the current Annex IV must say which text it means."
+  },
+  "relations": [
+    {
+      "id": "basel-convention-1989",
+      "relation": "amends",
+      "note": "Replaces Annex IV (disposal operations), effective 1 January 2030."
+    }
+  ],
+  "gaps": [
+    "The amendment is not yet effective and is not part of the stored consolidated text; its entry into force is a declared future date.",
+    "Objections notified after the Depositary's communication are not captured.",
+    "Only the English text was acquired."
+  ],
+  "provenance": {
+    "discovered_via": "Cited in the 2025 booklet's Secretariat note under Annex IV and linked from the Convention's text page.",
+    "search_dates": [
+      "2026-12-01"
+    ],
+    "notes": null
+  }
+}

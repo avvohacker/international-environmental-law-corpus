@@ -1,0 +1,13 @@
+# Generated output does not define the repository's language mix.
+# Linguist excludes it from GitHub's language statistics.
+build/** linguist-generated
+views/** linguist-generated
+site/** linguist-generated
+INDEX.md linguist-generated
+EXAMPLES.md linguist-generated
+corpus/*/versions/*/units.jsonl linguist-generated
+corpus/*/manifest.json linguist-generated
+
+# Third-party documents do not define it either.
+sources/** linguist-documentation
+corpus/*/versions/*/text/** linguist-documentation

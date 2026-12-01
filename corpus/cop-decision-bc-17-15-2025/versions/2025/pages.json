@@ -1,0 +1,24 @@
+{
+  "instrument_id": "cop-decision-bc-17-15-2025",
+  "language": "en",
+  "page_count": 2,
+  "pages": [
+    {
+      "char_end": 2934,
+      "char_start": 0,
+      "page": 1,
+      "printed": null
+    },
+    {
+      "char_end": 4887,
+      "char_start": 2935,
+      "page": 2,
+      "printed": null
+    }
+  ],
+  "source_id": "unep-chw-cop17-bc-17-15-en",
+  "source_sha256": "5a0d83a3989221625ee18217a628070d3ee4c24636e697797f8e6fd5fa7f4ed0",
+  "text_sha256": "2c7502506c77c53a887c4018c4cf1fe7f45d0fff52b565e6097cf331eb31a591",
+  "tool": "pypdf 6.1.1",
+  "version_id": "2025"
+}

@@ -1,0 +1,27 @@
+{
+  "files": [
+    {
+      "bytes": 34221,
+      "path": "corpus/basel-protocol-liability-1999/versions/2025-revised/text/en.txt",
+      "role": "text",
+      "sha256": "aa3ed66fd0ad9b603138a6b53008e1ccc2bf6e1747b581c67def53619275e691"
+    },
+    {
+      "bytes": 2368,
+      "path": "corpus/basel-protocol-liability-1999/versions/2025-revised/pages.json",
+      "role": "pages",
+      "sha256": "8e425b7c11c9a61eb8485bd4801bdc9fa0439f42bef8b50c586dca2b7c4f39a9"
+    },
+    {
+      "bytes": 170603,
+      "path": "corpus/basel-protocol-liability-1999/versions/2025-revised/units.jsonl",
+      "role": "units",
+      "sha256": "284ec23dc28b556a6b454412d8506aed7b784d8b86ac9319b7d36ca45cec1020"
+    }
+  ],
+  "instrument_id": "basel-protocol-liability-1999",
+  "primary_text": "text/en.txt",
+  "source_ids": [
+    "unep-chw-convtext-2025-en"
+  ]
+}

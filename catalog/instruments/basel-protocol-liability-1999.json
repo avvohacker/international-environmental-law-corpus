@@ -1,0 +1,236 @@
+{
+  "id": "basel-protocol-liability-1999",
+  "title": {
+    "official": "Basel Protocol on Liability and Compensation for Damage Resulting from Transboundary Movements of Hazardous Wastes and their Disposal",
+    "short": "Basel Protocol on Liability and Compensation",
+    "english": "Basel Protocol on Liability and Compensation for Damage Resulting from Transboundary Movements of Hazardous Wastes and their Disposal",
+    "other": []
+  },
+  "aliases": [
+    "Basel Liability Protocol",
+    "Liability and Compensation Protocol",
+    "Basel Protocol 1999"
+  ],
+  "subjects": [
+    "hazardous-waste",
+    "liability",
+    "compensation",
+    "transboundary-movement",
+    "environmental-protection"
+  ],
+  "category": "environmental_treaty",
+  "instrument_type": "protocol",
+  "binding_status": "binding",
+  "status": "not_in_force",
+  "status_note": "Adopted on 10 December 1999 and not in force as at the 2025 booklet's cut-off: the publication states that the Protocol 'has yet to enter into force'. Article 29(1) requires twenty instruments for entry into force.",
+  "legal_form": {
+    "qualification": "treaty",
+    "rationale": "A protocol to the Basel Convention adopted by the fifth meeting of the Conference of the Parties under Article 12 of the Convention, with its own entry-into-force clause (Article 29) and its own depositary (Article 32).",
+    "source_ids": [
+      "unep-chw-convtext-2025-en"
+    ]
+  },
+  "issuer": [
+    {
+      "name": "Conference of the Parties to the Basel Convention, fifth meeting",
+      "role": "issuer",
+      "url": "https://www.basel.int/TheConvention/Overview/LiabilityProtocol/tabid/2399/Default.aspx"
+    },
+    {
+      "name": "Secretary-General of the United Nations",
+      "role": "depositary",
+      "url": "https://treaties.un.org"
+    }
+  ],
+  "adoption": {
+    "body": "Conference of the Parties to the Basel Convention, fifth meeting",
+    "date": "1999-12-10",
+    "place": "Basel",
+    "source_ids": [
+      "unep-chw-convtext-2025-en"
+    ]
+  },
+  "dates": {
+    "adopted": "1999-12-10",
+    "opened_for_signature": null,
+    "entered_into_force": null,
+    "verified_on": "2026-12-01",
+    "notes": "Adopted on 10 December 1999 (booklet, printed page 3). No entry into force has occurred as at the publication's cut-off; the Protocol's own signature period is not stated in the stored pages and is not asserted here."
+  },
+  "entry_into_force": {
+    "general": {
+      "date": null,
+      "rule": "Ninetieth day after the deposit of the twentieth instrument of ratification, acceptance, formal confirmation, approval or accession.",
+      "basis_unit": "basel-protocol-liability-1999--2025-revised--a29",
+      "source_ids": [
+        "unep-chw-convtext-2025-en"
+      ]
+    },
+    "per_party": {
+      "rule": "Ninetieth day after the date on which that State or regional economic integration organisation deposits its own instrument.",
+      "basis_unit": "basel-protocol-liability-1999--2025-revised--a29",
+      "captured": false,
+      "note": "No per-Party date exists yet and none is asserted. Article 29(2) states the rule that will apply once the Protocol is in force.",
+      "source_ids": [
+        "unep-chw-convtext-2025-en"
+      ]
+    },
+    "notes": "The corpus keeps the general and the per-Party rule apart even where neither has produced a date, so that a citation cannot mistake the second for the first."
+  },
+  "parties": {
+    "act": "treaty_signature",
+    "as_of": "2026-12-01",
+    "summary": "No party or signature count is asserted. The Secretariat publishes the Protocol's status in a client-side table that was not machine-readable at acquisition.",
+    "counts": {},
+    "entries": [],
+    "reservations": [],
+    "declarations": [],
+    "unknowns": [
+      "Number of Parties and signatories is not captured.",
+      "Deposit dates are not captured."
+    ],
+    "source_ids": [
+      "unep-chw-convtext-2025-en"
+    ]
+  },
+  "languages": {
+    "authentic": [
+      "ar",
+      "zh",
+      "en",
+      "fr",
+      "ru",
+      "es"
+    ],
+    "stored": [
+      "en"
+    ],
+    "translations": [],
+    "note": "Article 33 states that the original Arabic, Chinese, English, French, Russian and Spanish texts are equally authentic. Only the English text in the 2025 booklet was acquired.",
+    "source_ids": [
+      "unep-chw-convtext-2025-en"
+    ],
+    "locator": "Article 33 (unit basel-protocol-liability-1999--2025-revised--a33)"
+  },
+  "versions": [
+    {
+      "id": "2025-revised",
+      "label": "Text and Annexes, as printed in the 2025 booklet",
+      "date": "2026-10",
+      "revision": "2025",
+      "publication": "UNEP/BRS/2025/5/Rev.1, designed and printed at United Nations, Geneva, October 2026 (pages 73-91 of the booklet)",
+      "incorporates": "The Protocol as adopted on 10 December 1999, without amendments.",
+      "languages": [
+        "en"
+      ],
+      "source_id": "unep-chw-convtext-2025-en",
+      "text_file": "text/en.txt",
+      "authenticity": {
+        "status": "publication_for_information",
+        "note": "The booklet states that it is published for information only and does not substitute the original authentic texts deposited with the Secretary-General."
+      },
+      "extraction": {
+        "tool": "pypdf 6.1.1",
+        "ranges": [
+          {
+            "from": 75,
+            "to": 90
+          },
+          {
+            "from": 91,
+            "to": 93
+          }
+        ],
+        "strip_header": "^\\s*(?:BASEL CONVENTION\\s*\\|\\s*(\\d+)|(\\d+)\\s*\\|\\s*BASEL CONVENTION)\\s*$",
+        "note": "Pages 75-90 carry the Protocol's preamble and Articles 1-33; pages 91-93 carry Annexes A and B. The booklet's running header and page number are removed and kept in pages.json. Footnote text printed at the foot of a page is not separated from the body, because the text layer reports every fragment at font size 1.0 in a rotated coordinate space."
+      },
+      "segmentation": {
+        "mode": "treaty",
+        "article_heading": "^ARTICLE\\s+(?P<number>\\d+[A-Z]?)\\s*$",
+        "annex_heading": "^ANNEX\\s+(?P<label>[IVX]+(?:\\s+[AB])?|[AB])(?P<marks>\\d{1,2})?\\s*$",
+        "annex_entries": {
+          "B": {
+            "pattern": "^(?P<code>\\d{1,2})\\.\\s+(?P<text>.*)$",
+            "headers": [
+              "Paragraph",
+              "Financial limit"
+            ],
+            "headers_source": "editorial",
+            "row": [
+              "{code}",
+              "{text}"
+            ],
+            "sequence": true
+          }
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "unep-chw-convtext-2025-en",
+      "kind": "official_primary",
+      "publisher": "Secretariat of the Basel Convention (UNEP)",
+      "url": "https://www.basel.int/Portals/4/download.aspx?e=UNEP-CHW-IMPL-CONVTEXT-2025.English.pdf",
+      "accessed": "2026-12-01",
+      "http_status": 200,
+      "language": "en",
+      "sha256": "5359f3c31ec537e5afcd28273d7441d710f65ff4b36f4accd74ee7a59d98b75b",
+      "local_path": "sources/unep-chw-convtext-2025-en/UNEP-CHW-IMPL-CONVTEXT-2025.English.pdf",
+      "note": "The Protocol's text and Annexes A and B are printed in the same official booklet as the Convention; the extraction reads pages 75-93 only."
+    }
+  ],
+  "rights": {
+    "status": "reuse_permitted",
+    "licence": "Secretariat of the Basel Convention (SBC) booklet terms, 2025",
+    "note": "Reproduction for educational and non-profit purposes is permitted with acknowledgement of the source; resale and commercial use require prior written permission from the Secretariat. Copyright remains with the Secretariat.",
+    "url": "https://www.basel.int/Portals/4/download.aspx?e=UNEP-CHW-IMPL-CONVTEXT-2025.English.pdf"
+  },
+  "verification": {
+    "level": "metadata_verified",
+    "checks": [
+      {
+        "check": "Booklet introduction read for adoption and status.",
+        "date": "2026-12-01",
+        "result": "Adopted at the fifth meeting of the Conference of the Parties on 10 December 1999 and 'has yet to enter into force' at the publication's cut-off."
+      },
+      {
+        "check": "Final clauses read from the stored text.",
+        "date": "2026-12-01",
+        "result": "Article 29 states the entry-into-force rule; Article 32 names the Secretary-General as depositary; Article 33 lists the six authentic texts."
+      },
+      {
+        "check": "Full text acquired, hashed and segmented.",
+        "date": "2026-12-01",
+        "result": "Pages 75-93 of the official 2025 booklet (SHA-256 5359f3c31ec537e5afcd28273d7441d710f65ff4b36f4accd74ee7a59d98b75b) extracted into text/en.txt and segmented into 33 articles and the annexes."
+      },
+      {
+        "check": "Page images compared with the extracted text.",
+        "date": "2026-12-01",
+        "result": "Not performed; the record stays at metadata_verified."
+      }
+    ],
+    "notes": "The Protocol has never been in force, so no Party has an entry-into-force date; the corpus says so rather than leaving the field empty."
+  },
+  "relations": [
+    {
+      "id": "basel-convention-1989",
+      "relation": "protocol_to",
+      "note": "Adopted under Article 12 of the Basel Convention."
+    }
+  ],
+  "gaps": [
+    "The Protocol is not in force; no general or per-Party entry-into-force date exists to record.",
+    "Party and signature counts, and deposit dates, are not captured: the Secretariat's status table is client-side and was not machine-readable at acquisition on 2026-12-01.",
+    "Only the English text is stored; the other five authentic texts under Article 33 were not acquired.",
+    "Annex A is not segmented into rows: two numbers in its list are broken by the text layer ('1 7.' where the printing reads 17), so the annex is kept as one unit rather than addressed by a number that might be wrong.",
+    "Footnote text printed at the foot of a page remains in the page's text flow and is not emitted as a separate note unit."
+  ],
+  "provenance": {
+    "discovered_via": "Printed in the same 2025 booklet acquired for the Basel Convention; the Secretariat's Liability Protocol pages name the adoption date.",
+    "search_dates": [
+      "2026-12-01"
+    ],
+    "notes": "One acquisition feeds two instruments."
+  }
+}

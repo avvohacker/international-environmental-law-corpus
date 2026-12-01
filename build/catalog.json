@@ -1,0 +1,1307 @@
+{
+  "acquisitions": [
+    {
+      "accessed": "2026-12-01",
+      "bytes": 1400442,
+      "http_status": 200,
+      "id": "unep-chw-convtext-2025-en",
+      "instrument_ids": [
+        "basel-convention-1989",
+        "basel-protocol-liability-1999",
+        "basel-ban-amendment-1995"
+      ],
+      "local_path": "sources/unep-chw-convtext-2025-en/UNEP-CHW-IMPL-CONVTEXT-2025.English.pdf",
+      "media_type": "application/pdf",
+      "note": "English booklet of 95 pages, UNEP/BRS/2025/5/Rev.1, printed October 2026. One acquisition feeds three instruments: the Convention (pages 6-31 and 34-74), the Protocol (pages 75-93) and the Ban Amendment (read through the consolidated Article 4A and Annex VII).",
+      "publisher": "Secretariat of the Basel Convention (UNEP)",
+      "rights_note": "Booklet terms: reproduction in whole or in part for educational and non-profit purposes is permitted without special permission provided the source is acknowledged; resale and other commercial use require prior written permission from the Secretariat. Copyright remains with the Secretariat.",
+      "rights_status": "reuse_permitted",
+      "sha256": "5359f3c31ec537e5afcd28273d7441d710f65ff4b36f4accd74ee7a59d98b75b",
+      "stored": true,
+      "title": "Basel Convention on the Control of Transboundary Movements of Hazardous Wastes and their Disposal; Protocol on Liability and Compensation - Text and Annexes, revised in 2025",
+      "url": "https://www.basel.int/Portals/4/download.aspx?e=UNEP-CHW-IMPL-CONVTEXT-2025.English.pdf"
+    },
+    {
+      "accessed": "2026-12-01",
+      "bytes": 118741,
+      "http_status": 200,
+      "id": "unep-chw-cop14-bc-14-12-en",
+      "instrument_ids": [
+        "cop-decision-bc-14-12-2019"
+      ],
+      "local_path": "sources/unep-chw-cop14-bc-14-12-en/UNEP-CHW-COP.14-BC-14-12.English.pdf",
+      "media_type": "application/pdf",
+      "note": "Two pages, English. The day of adoption is not printed in the document; the year is recorded from the booklet's introduction.",
+      "publisher": "Secretariat of the Basel Convention (UNEP)",
+      "rights_note": "Official document of the Secretariat, stored unaltered. Reuse beyond reading follows the Secretariat's terms.",
+      "rights_status": "public_official_text",
+      "sha256": "e68971ea84f3857eb85594b55c5472c5fc4da4372e4bc035400dc44ca222e87c",
+      "stored": true,
+      "title": "BC-14/12: Amendments to Annexes II, VIII and IX to the Basel Convention",
+      "url": "https://www.basel.int/Portals/4/download.aspx?d=UNEP-CHW-COP.14-BC-14-12.English.pdf"
+    },
+    {
+      "accessed": "2026-12-01",
+      "bytes": 151747,
+      "http_status": 200,
+      "id": "unep-chw-cop17-bc-17-15-en",
+      "instrument_ids": [
+        "cop-decision-bc-17-15-2025"
+      ],
+      "local_path": "sources/unep-chw-cop17-bc-17-15-en/UNEP-CHW-COP.17-BC-17-15.English.pdf",
+      "media_type": "application/pdf",
+      "note": "Two pages, English. Fixes 1 January 2030 as the date on which the Annex IV replacement becomes effective.",
+      "publisher": "Secretariat of the Basel Convention (UNEP)",
+      "rights_note": "Official document of the Secretariat, stored unaltered. Reuse beyond reading follows the Secretariat's terms.",
+      "rights_status": "public_official_text",
+      "sha256": "5a0d83a3989221625ee18217a628070d3ee4c24636e697797f8e6fd5fa7f4ed0",
+      "stored": true,
+      "title": "BC-17/15: Amendment to Annex IV to the Basel Convention",
+      "url": "https://www.basel.int/Portals/4/download.aspx?d=UNEP-CHW-COP.17-BC-17-15.English.pdf"
+    },
+    {
+      "accessed": "2026-12-01",
+      "bytes": 660430,
+      "http_status": 200,
+      "id": "basel-decision-iii-1-1995",
+      "instrument_ids": [
+        "basel-ban-amendment-1995"
+      ],
+      "local_path": null,
+      "media_type": "application/pdf",
+      "note": "Registered but not stored: both pages extract zero characters under pypdf 6.1.1, so the scan is not a citable text and its operative words are cited from the consolidated Convention instead.",
+      "publisher": "Secretariat of the Basel Convention (UNEP)",
+      "rights_note": "Official document of the Secretariat. Not stored because it carries no machine-readable text.",
+      "rights_status": "public_official_text",
+      "sha256": "4184fb2c4ef7d17e8e15eb25944296a08d58268d11289d28466922544cedcc54",
+      "stored": false,
+      "title": "Decision III/1: Amendment to the Basel Convention (Ban Amendment)",
+      "url": "https://www.basel.int/Portals/4/download.aspx?d=UNEP-CHW-COP.3-BC-III-1.English.pdf"
+    }
+  ],
+  "counts": {
+    "instruments": 5,
+    "paragraphs": 184,
+    "stored_originals": 3,
+    "text_characters": 157012,
+    "units": 410,
+    "versions": 4
+  },
+  "generated_by": "tools/build.py",
+  "instruments": [
+    {
+      "adoption": {
+        "body": "Conference of the Parties to the Basel Convention, third meeting",
+        "date": "1995-09-22",
+        "decision": "III/1",
+        "place": null,
+        "source_ids": [
+          "unep-chw-convtext-2025-en",
+          "basel-decision-iii-1-1995"
+        ]
+      },
+      "aliases": [
+        "Ban Amendment",
+        "Basel Ban",
+        "Decision III/1 amendment"
+      ],
+      "binding_status": "binding",
+      "category": "treaty_amendment",
+      "dates": {
+        "adopted": "1995-09-22",
+        "entered_into_force": "2019-12-05",
+        "notes": "Adopted by decision III/1 on 22 September 1995 (Secretariat notes in the 2025 booklet under Article 4A and Annex VII). Entered into force on 5 December 2019 (booklet, printed page 3).",
+        "opened_for_signature": null,
+        "verified_on": "2026-12-01"
+      },
+      "entry_into_force": {
+        "general": {
+          "basis_unit": "basel-convention-1989--2025-revised--a17",
+          "date": "2019-12-05",
+          "rule": "Ninetieth day after the Depositary received instruments of acceptance from three-fourths of the Parties that had accepted the amendment, under Article 17(5).",
+          "source_ids": [
+            "unep-chw-convtext-2025-en"
+          ]
+        },
+        "notes": "The general date is the date the amendment entered into force among the Parties that had accepted it; a Party that accepted it later has its own date.",
+        "per_party": {
+          "basis_unit": "basel-convention-1989--2025-revised--a17",
+          "captured": false,
+          "note": "No per-Party acceptance date is stored: the depositary notifications and the Secretariat's client-side status table were not machine-readable at acquisition.",
+          "rule": "Ninetieth day after that Party deposits its own instrument of ratification, approval, formal confirmation or acceptance (Article 17(5), second sentence).",
+          "source_ids": [
+            "unep-chw-convtext-2025-en"
+          ]
+        }
+      },
+      "gaps": [
+        "No text of the amendment is stored: the Secretariat's decision PDF is a scan without a text layer, and the operative words are reproduced in the consolidated Convention instead.",
+        "Per-Party acceptance dates are not captured.",
+        "Annex VII, as printed in the booklet, does not reproduce the list of Parties and States to which Article 4A applies."
+      ],
+      "id": "basel-ban-amendment-1995",
+      "instrument_type": "amendment",
+      "issuer": [
+        {
+          "name": "Conference of the Parties to the Basel Convention, third meeting",
+          "role": "issuer",
+          "url": "https://www.basel.int/TheConvention/ConferenceoftheParties/OverviewandMandate/tabid/1316/Default.aspx"
+        }
+      ],
+      "languages": {
+        "authentic": [
+          "ar",
+          "zh",
+          "en",
+          "fr",
+          "ru",
+          "es"
+        ],
+        "locator": "Article 4A (unit basel-convention-1989--2025-revised--a4a) and Annex VII (unit basel-convention-1989--2025-revised--annex-vii)",
+        "note": "The amendment is carried in the English consolidated text. Its text in the other authentic languages of the Convention was not acquired.",
+        "source_ids": [
+          "unep-chw-convtext-2025-en"
+        ],
+        "stored": [
+          "en"
+        ],
+        "translations": []
+      },
+      "legal_form": {
+        "qualification": "treaty",
+        "rationale": "An amendment to the Convention adopted under Article 17 by decision III/1 of the third meeting of the Conference of the Parties. It inserts a new preambular paragraph 7 bis, a new Article 4A and a new Annex VII. Its text is carried in the consolidated Convention; the decision itself is a scanned document without a text layer.",
+        "source_ids": [
+          "unep-chw-convtext-2025-en"
+        ]
+      },
+      "parties": {
+        "act": "treaty_signature",
+        "as_of": "2026-12-01",
+        "counts": {},
+        "declarations": [],
+        "entries": [],
+        "reservations": [],
+        "source_ids": [
+          "unep-chw-convtext-2025-en"
+        ],
+        "summary": "No acceptance count is asserted. The Secretariat publishes the Amendment's ratifications in a client-side table that was not machine-readable at acquisition.",
+        "unknowns": [
+          "Number of Parties that have accepted the amendment is not captured.",
+          "Per-Party acceptance dates are not captured."
+        ]
+      },
+      "provenance": {
+        "discovered_via": "Secretariat notes under Article 4A and Annex VII in the consolidated text; decision document linked from the Convention's amendments page.",
+        "notes": null,
+        "search_dates": [
+          "2026-12-01"
+        ]
+      },
+      "relations": [
+        {
+          "id": "basel-convention-1989",
+          "note": "Inserts preambular paragraph 7 bis, Article 4A and Annex VII; in force since 5 December 2019.",
+          "relation": "amends"
+        }
+      ],
+      "rights": {
+        "licence": "Secretariat of the Basel Convention (SBC) booklet terms, 2025",
+        "note": "The consolidated text is reproduced under the booklet's educational and non-profit terms with acknowledgement. The scanned decision is not stored.",
+        "status": "reuse_permitted",
+        "url": "https://www.basel.int/Portals/4/download.aspx?e=UNEP-CHW-IMPL-CONVTEXT-2025.English.pdf"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-01",
+          "http_status": 200,
+          "id": "unep-chw-convtext-2025-en",
+          "kind": "official_primary",
+          "language": "en",
+          "local_path": "sources/unep-chw-convtext-2025-en/UNEP-CHW-IMPL-CONVTEXT-2025.English.pdf",
+          "note": "The amendment's operative text is reproduced in the consolidated Convention at Article 4A and Annex VII; the booklet's introduction and Secretariat notes give its adoption and entry-into-force dates.",
+          "publisher": "Secretariat of the Basel Convention (UNEP)",
+          "sha256": "5359f3c31ec537e5afcd28273d7441d710f65ff4b36f4accd74ee7a59d98b75b",
+          "url": "https://www.basel.int/Portals/4/download.aspx?e=UNEP-CHW-IMPL-CONVTEXT-2025.English.pdf"
+        },
+        {
+          "accessed": "2026-12-01",
+          "http_status": 200,
+          "id": "basel-decision-iii-1-1995",
+          "kind": "official_primary",
+          "language": "en",
+          "local_path": null,
+          "note": "Decision III/1 as issued. The PDF is a two-page scan with no text layer (every page extracts zero characters), so it is registered but not stored or segmented; its operative words are cited from the consolidated text.",
+          "publisher": "Secretariat of the Basel Convention (UNEP)",
+          "sha256": "4184fb2c4ef7d17e8e15eb25944296a08d58268d11289d28466922544cedcc54",
+          "url": "https://www.basel.int/Portals/4/download.aspx?d=UNEP-CHW-COP.3-BC-III-1.English.pdf"
+        }
+      ],
+      "status": "in_force",
+      "status_note": "In force since 5 December 2019 (booklet, printed page 3). For any Party that accepted it later, Article 17(5) sets the date at the ninetieth day after its own instrument of acceptance.",
+      "subjects": [
+        "hazardous-waste",
+        "export-ban",
+        "amendment",
+        "transboundary-movement"
+      ],
+      "title": {
+        "english": "Amendment to the Basel Convention ... adopted by decision III/1 (Ban Amendment)",
+        "official": "Amendment to the Basel Convention on the Control of Transboundary Movements of Hazardous Wastes and their Disposal adopted by decision III/1 (Ban Amendment)",
+        "other": [],
+        "short": "Basel Ban Amendment"
+      },
+      "verification": {
+        "checks": [
+          {
+            "check": "Adoption date and content read from the Secretariat's notes in the consolidated text.",
+            "date": "2026-12-01",
+            "result": "Note 3 under Article 4A and note 17 under Annex VII: 'added by decision III/1 of 22 September 1995'; the introduction adds the entry into force on 5 December 2019."
+          },
+          {
+            "check": "Decision PDF inspected for text.",
+            "date": "2026-12-01",
+            "result": "Both pages yield zero characters under pypdf 6.1.1: the document is a scan. It is therefore not treated as citable text."
+          },
+          {
+            "check": "Amendment text located in the consolidated text.",
+            "date": "2026-12-01",
+            "result": "Article 4A and Annex VII are present as units of the Convention's 2025 text; Annex VII is printed without the list of States it names."
+          }
+        ],
+        "level": "metadata_verified",
+        "notes": "The amendment is cited through the consolidated text, not through the scan."
+      },
+      "versions": []
+    },
+    {
+      "adoption": {
+        "body": "Conference of Plenipotentiaries, Basel",
+        "date": "1989-03-22",
+        "place": "Basel, Switzerland",
+        "source_ids": [
+          "unep-chw-convtext-2025-en"
+        ]
+      },
+      "aliases": [
+        "Basel Convention",
+        "Basel Convention 1989",
+        "Convention on the Control of Transboundary Movements of Hazardous Wastes",
+        "BC"
+      ],
+      "binding_status": "binding",
+      "category": "environmental_treaty",
+      "dates": {
+        "adopted": "1989-03-22",
+        "closed_for_signature": "1990-03-22",
+        "entered_into_force": "1992-05-05",
+        "notes": "Adopted and opened for signature in Basel on 22 March 1989; signature continued at Berne from 23 March 1989 to 30 June 1989 and at United Nations Headquarters in New York from 1 July 1989 to 22 March 1990 (Article 21). Entered into force on 5 May 1992 (booklet, printed page 3).",
+        "opened_for_signature": "1989-03-22",
+        "verified_on": "2026-12-01"
+      },
+      "entry_into_force": {
+        "general": {
+          "basis_unit": "basel-convention-1989--2025-revised--a25",
+          "date": "1992-05-05",
+          "rule": "Ninetieth day after the deposit of the twentieth instrument of ratification, acceptance, formal confirmation, approval or accession.",
+          "source_ids": [
+            "unep-chw-convtext-2025-en"
+          ]
+        },
+        "notes": "Article 25(1) fixes the general date, Article 25(2) the date for each later Party. The corpus keeps the two apart so that a citation can say which one it means.",
+        "per_party": {
+          "basis_unit": "basel-convention-1989--2025-revised--a25",
+          "captured": false,
+          "note": "The distinction is modelled but no per-Party date is stored: the Secretariat's status tables are rendered client-side and no depositary table was machine-readable at acquisition. Party-by-party dates therefore remain a declared gap.",
+          "rule": "Ninetieth day after the date on which that State or integration organisation deposits its own instrument.",
+          "source_ids": [
+            "unep-chw-convtext-2025-en"
+          ]
+        }
+      },
+      "gaps": [
+        "Party-by-party deposit dates, and therefore per-Party entry into force, are not captured: the Secretariat's status tables are rendered client-side and no depositary table was machine-readable at acquisition on 2026-12-01.",
+        "No party count or signature count is asserted: none was verifiable from the material acquired.",
+        "Only the English version is stored. The Arabic, Chinese, French, Russian and Spanish texts are equally authentic under Article 29 and were not acquired.",
+        "Notes printed at the foot of a page remain in the page's text flow; they are not emitted as separate units. A unit that ends at a page foot can carry the note printed there.",
+        "Annex VII is printed in this edition as its heading and the Secretariat's note only; the list of Parties and States it names is not reproduced in the booklet.",
+        "The amendment adopted by decision BC-17/15 on 9 May 2025 (Annex IV, effective 1 January 2030) is not part of the stored text.",
+        "Entry-level codes in Annexes VIII and IX are not separately addressable: some text-layer lines glue footnote markers to the code (for example 'A118123'), so entries are segmented at group level (A1-A4, B1-B3) instead of at a code that might be wrong.",
+        "Annex II entry Y48 carries its footnote markers inside the printed line ('Y486, 7'); the entry is identified as Y48 and the markers remain in its text.",
+        "The corpus locates and reproduces provisions; it does not interpret them or state their effect in any domestic legal order."
+      ],
+      "id": "basel-convention-1989",
+      "instrument_type": "treaty",
+      "issuer": [
+        {
+          "name": "Conference of Plenipotentiaries on the Control of Transboundary Movements of Hazardous Wastes",
+          "role": "issuer",
+          "url": "https://www.basel.int/TheConvention/Overview/TextoftheConvention/tabid/1275/Default.aspx"
+        },
+        {
+          "name": "Secretary-General of the United Nations",
+          "role": "depositary",
+          "url": "https://treaties.un.org"
+        }
+      ],
+      "languages": {
+        "authentic": [
+          "ar",
+          "zh",
+          "en",
+          "fr",
+          "ru",
+          "es"
+        ],
+        "locator": "Article 29 (unit basel-convention-1989--2025-revised--a29)",
+        "note": "Article 29 states that the original Arabic, Chinese, English, French, Russian and Spanish texts are equally authentic. Only the English version of the 2025 booklet was acquired.",
+        "source_ids": [
+          "unep-chw-convtext-2025-en"
+        ],
+        "stored": [
+          "en"
+        ],
+        "translations": []
+      },
+      "legal_form": {
+        "qualification": "treaty",
+        "rationale": "A multilateral convention adopted by a conference of plenipotentiaries on 22 March 1989, which entered into force on 5 May 1992 and is deposited with the Secretary-General of the United Nations (Article 28). The stored 2025 booklet is published for information only; the authentic texts are those deposited with the Secretary-General (booklet, printed page 3).",
+        "source_ids": [
+          "unep-chw-convtext-2025-en"
+        ]
+      },
+      "parties": {
+        "act": "treaty_signature",
+        "as_of": "2026-12-01",
+        "counts": {},
+        "declarations": [],
+        "entries": [],
+        "reservations": [],
+        "source_ids": [
+          "unep-chw-convtext-2025-en"
+        ],
+        "summary": "The Secretariat's status page presents the Parties and signatories in a client-side table that was not machine-readable at acquisition. No party count, signature count or reservation list is asserted by this corpus.",
+        "unknowns": [
+          "Party count is not captured.",
+          "Signature count is not captured.",
+          "Party-by-party deposit dates, and therefore per-Party entry into force, are not captured.",
+          "Reservations are excluded by Article 26(1); declarations made under Article 26(2) are not captured."
+        ]
+      },
+      "provenance": {
+        "discovered_via": "Basel Convention Secretariat website, 'Text of the Convention' page.",
+        "notes": "One acquisition (the 2025 booklet) feeds both the Convention and the Liability Protocol; each instrument extracts its own pages from it.",
+        "search_dates": [
+          "2026-12-01"
+        ]
+      },
+      "relations": [
+        {
+          "id": "basel-protocol-liability-1999",
+          "note": "The Liability and Compensation Protocol was adopted under Article 12 of the Convention at the fifth meeting of the Conference of the Parties.",
+          "relation": "has_protocol"
+        },
+        {
+          "id": "basel-ban-amendment-1995",
+          "note": "Decision III/1 inserted preambular paragraph 7 bis, Article 4A and Annex VII.",
+          "relation": "amended_by"
+        },
+        {
+          "id": "cop-decision-bc-14-12-2019",
+          "note": "Amendments to Annexes II, VIII and IX on plastic waste, effective 1 January 2021.",
+          "relation": "amended_by"
+        },
+        {
+          "id": "cop-decision-bc-17-15-2025",
+          "note": "Amendment replacing Annex IV, adopted 9 May 2025, effective 1 January 2030 and outside the stored text.",
+          "relation": "amended_by"
+        }
+      ],
+      "rights": {
+        "licence": "Secretariat of the Basel Convention (SBC) booklet terms, 2025",
+        "note": "The booklet states that it may be reproduced in whole or in part and in any form for educational and non-profit purposes without special permission, provided acknowledgement of the source is made; resale and any other commercial use require prior written permission from the Secretariat. The stored copy is unaltered and carries that acknowledgement. Copyright remains with the Secretariat; this repository's licence does not extend to it.",
+        "status": "reuse_permitted",
+        "url": "https://www.basel.int/Portals/4/download.aspx?e=UNEP-CHW-IMPL-CONVTEXT-2025.English.pdf"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-01",
+          "http_status": 200,
+          "id": "unep-chw-convtext-2025-en",
+          "kind": "official_primary",
+          "language": "en",
+          "local_path": "sources/unep-chw-convtext-2025-en/UNEP-CHW-IMPL-CONVTEXT-2025.English.pdf",
+          "note": "Official English booklet 'Basel Convention ... and Basel Protocol on Liability and Compensation, Text and Annexes, revised in 2025', 95 pages, stored unaltered. Printed for information only; the authentic texts are the depositary's.",
+          "publisher": "Secretariat of the Basel Convention (UNEP)",
+          "sha256": "5359f3c31ec537e5afcd28273d7441d710f65ff4b36f4accd74ee7a59d98b75b",
+          "url": "https://www.basel.int/Portals/4/download.aspx?e=UNEP-CHW-IMPL-CONVTEXT-2025.English.pdf"
+        },
+        {
+          "accessed": "2026-12-01",
+          "http_status": 200,
+          "id": "basel-convention-landing",
+          "kind": "official_secondary",
+          "language": "en",
+          "local_path": null,
+          "note": "Landing page from which the 2025 English booklet was obtained; states that a 2025 revised text exists and that the amendment adopted by decision BC-17/15 is not reflected in the booklet.",
+          "publisher": "Secretariat of the Basel Convention (UNEP)",
+          "sha256": null,
+          "url": "https://www.basel.int/TheConvention/Overview/TextoftheConvention/tabid/1275/Default.aspx"
+        }
+      ],
+      "status": "in_force",
+      "status_note": "In force since 5 May 1992 for the Convention as a whole. The status of individual Parties is not captured in this corpus.",
+      "subjects": [
+        "hazardous-waste",
+        "transboundary-movement",
+        "waste-management",
+        "pollution",
+        "environmental-protection"
+      ],
+      "title": {
+        "english": "Basel Convention on the Control of Transboundary Movements of Hazardous Wastes and their Disposal",
+        "official": "Basel Convention on the Control of Transboundary Movements of Hazardous Wastes and their Disposal",
+        "other": [],
+        "short": "Basel Convention"
+      },
+      "verification": {
+        "checks": [
+          {
+            "check": "Booklet introduction read for adoption, entry into force and amendment history.",
+            "date": "2026-12-01",
+            "result": "Adopted 22 March 1989 by the Conference of Plenipotentiaries in Basel; entered into force 5 May 1992; Ban Amendment in force 5 December 2019; plastic-waste amendments effective 1 January 2021; e-waste amendments effective 1 January 2025; Liability Protocol adopted 10 December 1999 and not in force."
+          },
+          {
+            "check": "Final clauses read from the stored text.",
+            "date": "2026-12-01",
+            "result": "Article 25 states the entry-into-force rule for the Convention and for each later Party; Article 28 names the Secretary-General as depositary; Article 29 lists the six equally authentic texts."
+          },
+          {
+            "check": "Full text acquired, hashed and segmented.",
+            "date": "2026-12-01",
+            "result": "95-page official PDF, SHA-256 5359f3c31ec537e5afcd28273d7441d710f65ff4b36f4accd74ee7a59d98b75b; the Convention's pages extracted into text/en.txt and segmented into articles, paragraphs and annex entries."
+          },
+          {
+            "check": "Page images compared with the extracted text.",
+            "date": "2026-12-01",
+            "result": "Not performed. The extraction was checked for structure and completeness, not proof-read against page images; the record therefore stays at metadata_verified."
+          }
+        ],
+        "level": "metadata_verified",
+        "notes": "The stored publication is the Secretariat's informational booklet, not the certified authentic text. Cite the booklet for the reading and the depositary for the law."
+      },
+      "versions": [
+        {
+          "authenticity": {
+            "note": "The booklet states that it is published for information only and does not substitute the original authentic texts deposited with the Secretary-General.",
+            "status": "publication_for_information"
+          },
+          "date": "2026-10",
+          "extraction": {
+            "note": "Pages 6-31 carry the preamble and Articles 1-29 (including Article 4A); pages 34-74 carry Annexes I-IX. The running header and its page number are removed (the number is kept in pages.json); the divider page 33 and the blank page 32 are not part of the text. Footnote text printed at the foot of a page is not separated from the body: the text layer reports every fragment at font size 1.0 in a rotated coordinate space, so no rule distinguishes a note block from body lines. A unit ending at a page foot can therefore carry the note printed there; the Annex I note on decision IV/9 is an example.",
+            "ranges": [
+              {
+                "from": 6,
+                "to": 31
+              },
+              {
+                "from": 34,
+                "to": 74
+              }
+            ],
+            "strip_header": "^\\s*(?:BASEL CONVENTION\\s*\\|\\s*(\\d+)|(\\d+)\\s*\\|\\s*BASEL CONVENTION)\\s*$",
+            "tool": "pypdf 6.1.1"
+          },
+          "id": "2025-revised",
+          "incorporates": "The Convention text as amended up to the booklet's cut-off, including the Ban Amendment (new preambular paragraph 7 bis, Article 4A, Annex VII, in force 5 December 2019), Annexes VIII and IX, and the plastic-waste (effective 1 January 2021) and e-waste (effective 1 January 2025) amendments to Annexes II, VIII and IX.",
+          "label": "Text and Annexes, revised in 2025",
+          "languages": [
+            "en"
+          ],
+          "publication": "UNEP/BRS/2025/5/Rev.1, designed and printed at United Nations, Geneva, October 2026",
+          "revision": "2025",
+          "segmentation": {
+            "annex_entries": {
+              "I": {
+                "headers": [
+                  "Code",
+                  "Category"
+                ],
+                "headers_source": "editorial",
+                "pattern": "^(?P<code>Y\\d{1,2})\\s*(?P<text>.*)$",
+                "row": [
+                  "{code}",
+                  "{text}"
+                ]
+              },
+              "II": {
+                "headers": [
+                  "Code",
+                  "Category"
+                ],
+                "headers_source": "editorial",
+                "pattern": "^(?P<code>Y\\d{1,2})\\s*(?P<text>.*)$",
+                "row": [
+                  "{code}",
+                  "{text}"
+                ]
+              },
+              "III": {
+                "headers": [
+                  "UN Class",
+                  "Code",
+                  "Characteristics"
+                ],
+                "headers_source": "printed",
+                "pattern": "^(?P<class>\\d+(?:\\.\\d+)?)\\s+(?P<code>H\\d+(?:\\.\\d+)?)\\s*(?P<text>.*)$",
+                "row": [
+                  "{class}",
+                  "{code}",
+                  "{text}"
+                ]
+              },
+              "IV": {
+                "headers": [
+                  "Code",
+                  "Operation"
+                ],
+                "headers_source": "editorial",
+                "pattern": "^(?P<code>[DR]\\d{1,2})\\s+(?P<text>.*)$",
+                "row": [
+                  "{code}",
+                  "{text}"
+                ]
+              },
+              "IX": {
+                "headers": [
+                  "Group",
+                  "Waste group"
+                ],
+                "headers_source": "printed",
+                "kind": "annex-section",
+                "pattern": "^(?P<code>[AB]\\d)\\s+(?P<text>.+)$",
+                "row": [
+                  "{code}",
+                  "{text}"
+                ]
+              },
+              "VA": {
+                "headers": [
+                  "Item",
+                  "Information"
+                ],
+                "headers_source": "editorial",
+                "pattern": "^(?P<code>\\d{1,2}(?: \\d)?)\\.\\s+(?P<text>.*)$",
+                "row": [
+                  "{code}",
+                  "{text}"
+                ],
+                "sequence": true,
+                "stop_at": "^Notes$"
+              },
+              "VB": {
+                "headers": [
+                  "Item",
+                  "Information"
+                ],
+                "headers_source": "editorial",
+                "pattern": "^(?P<code>\\d{1,2}(?: \\d)?)\\.\\s+(?P<text>.*)$",
+                "row": [
+                  "{code}",
+                  "{text}"
+                ],
+                "sequence": true
+              },
+              "VI": {
+                "headers": [
+                  "Article"
+                ],
+                "headers_source": "printed",
+                "pattern": "^(?P<code>Article \\d{1,2})\\s*$",
+                "row": [
+                  "{code}"
+                ]
+              },
+              "VIII": {
+                "headers": [
+                  "Group",
+                  "Waste group"
+                ],
+                "headers_source": "printed",
+                "kind": "annex-section",
+                "pattern": "^(?P<code>[AB]\\d)\\s+(?P<text>.+)$",
+                "row": [
+                  "{code}",
+                  "{text}"
+                ]
+              }
+            },
+            "annex_heading": "^ANNEX\\s+(?P<label>[IVX]+(?:\\s+[AB])?|[AB])(?P<marks>\\d{1,2})?\\s*$",
+            "article_heading": "^ARTICLE\\s+(?P<number>\\d+[A-Z]?)\\s*$",
+            "mode": "treaty"
+          },
+          "source_id": "unep-chw-convtext-2025-en",
+          "text_file": "text/en.txt"
+        }
+      ]
+    },
+    {
+      "adoption": {
+        "body": "Conference of the Parties to the Basel Convention, fifth meeting",
+        "date": "1999-12-10",
+        "place": "Basel",
+        "source_ids": [
+          "unep-chw-convtext-2025-en"
+        ]
+      },
+      "aliases": [
+        "Basel Liability Protocol",
+        "Liability and Compensation Protocol",
+        "Basel Protocol 1999"
+      ],
+      "binding_status": "binding",
+      "category": "environmental_treaty",
+      "dates": {
+        "adopted": "1999-12-10",
+        "entered_into_force": null,
+        "notes": "Adopted on 10 December 1999 (booklet, printed page 3). No entry into force has occurred as at the publication's cut-off; the Protocol's own signature period is not stated in the stored pages and is not asserted here.",
+        "opened_for_signature": null,
+        "verified_on": "2026-12-01"
+      },
+      "entry_into_force": {
+        "general": {
+          "basis_unit": "basel-protocol-liability-1999--2025-revised--a29",
+          "date": null,
+          "rule": "Ninetieth day after the deposit of the twentieth instrument of ratification, acceptance, formal confirmation, approval or accession.",
+          "source_ids": [
+            "unep-chw-convtext-2025-en"
+          ]
+        },
+        "notes": "The corpus keeps the general and the per-Party rule apart even where neither has produced a date, so that a citation cannot mistake the second for the first.",
+        "per_party": {
+          "basis_unit": "basel-protocol-liability-1999--2025-revised--a29",
+          "captured": false,
+          "note": "No per-Party date exists yet and none is asserted. Article 29(2) states the rule that will apply once the Protocol is in force.",
+          "rule": "Ninetieth day after the date on which that State or regional economic integration organisation deposits its own instrument.",
+          "source_ids": [
+            "unep-chw-convtext-2025-en"
+          ]
+        }
+      },
+      "gaps": [
+        "The Protocol is not in force; no general or per-Party entry-into-force date exists to record.",
+        "Party and signature counts, and deposit dates, are not captured: the Secretariat's status table is client-side and was not machine-readable at acquisition on 2026-12-01.",
+        "Only the English text is stored; the other five authentic texts under Article 33 were not acquired.",
+        "Annex A is not segmented into rows: two numbers in its list are broken by the text layer ('1 7.' where the printing reads 17), so the annex is kept as one unit rather than addressed by a number that might be wrong.",
+        "Footnote text printed at the foot of a page remains in the page's text flow and is not emitted as a separate note unit."
+      ],
+      "id": "basel-protocol-liability-1999",
+      "instrument_type": "protocol",
+      "issuer": [
+        {
+          "name": "Conference of the Parties to the Basel Convention, fifth meeting",
+          "role": "issuer",
+          "url": "https://www.basel.int/TheConvention/Overview/LiabilityProtocol/tabid/2399/Default.aspx"
+        },
+        {
+          "name": "Secretary-General of the United Nations",
+          "role": "depositary",
+          "url": "https://treaties.un.org"
+        }
+      ],
+      "languages": {
+        "authentic": [
+          "ar",
+          "zh",
+          "en",
+          "fr",
+          "ru",
+          "es"
+        ],
+        "locator": "Article 33 (unit basel-protocol-liability-1999--2025-revised--a33)",
+        "note": "Article 33 states that the original Arabic, Chinese, English, French, Russian and Spanish texts are equally authentic. Only the English text in the 2025 booklet was acquired.",
+        "source_ids": [
+          "unep-chw-convtext-2025-en"
+        ],
+        "stored": [
+          "en"
+        ],
+        "translations": []
+      },
+      "legal_form": {
+        "qualification": "treaty",
+        "rationale": "A protocol to the Basel Convention adopted by the fifth meeting of the Conference of the Parties under Article 12 of the Convention, with its own entry-into-force clause (Article 29) and its own depositary (Article 32).",
+        "source_ids": [
+          "unep-chw-convtext-2025-en"
+        ]
+      },
+      "parties": {
+        "act": "treaty_signature",
+        "as_of": "2026-12-01",
+        "counts": {},
+        "declarations": [],
+        "entries": [],
+        "reservations": [],
+        "source_ids": [
+          "unep-chw-convtext-2025-en"
+        ],
+        "summary": "No party or signature count is asserted. The Secretariat publishes the Protocol's status in a client-side table that was not machine-readable at acquisition.",
+        "unknowns": [
+          "Number of Parties and signatories is not captured.",
+          "Deposit dates are not captured."
+        ]
+      },
+      "provenance": {
+        "discovered_via": "Printed in the same 2025 booklet acquired for the Basel Convention; the Secretariat's Liability Protocol pages name the adoption date.",
+        "notes": "One acquisition feeds two instruments.",
+        "search_dates": [
+          "2026-12-01"
+        ]
+      },
+      "relations": [
+        {
+          "id": "basel-convention-1989",
+          "note": "Adopted under Article 12 of the Basel Convention.",
+          "relation": "protocol_to"
+        }
+      ],
+      "rights": {
+        "licence": "Secretariat of the Basel Convention (SBC) booklet terms, 2025",
+        "note": "Reproduction for educational and non-profit purposes is permitted with acknowledgement of the source; resale and commercial use require prior written permission from the Secretariat. Copyright remains with the Secretariat.",
+        "status": "reuse_permitted",
+        "url": "https://www.basel.int/Portals/4/download.aspx?e=UNEP-CHW-IMPL-CONVTEXT-2025.English.pdf"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-01",
+          "http_status": 200,
+          "id": "unep-chw-convtext-2025-en",
+          "kind": "official_primary",
+          "language": "en",
+          "local_path": "sources/unep-chw-convtext-2025-en/UNEP-CHW-IMPL-CONVTEXT-2025.English.pdf",
+          "note": "The Protocol's text and Annexes A and B are printed in the same official booklet as the Convention; the extraction reads pages 75-93 only.",
+          "publisher": "Secretariat of the Basel Convention (UNEP)",
+          "sha256": "5359f3c31ec537e5afcd28273d7441d710f65ff4b36f4accd74ee7a59d98b75b",
+          "url": "https://www.basel.int/Portals/4/download.aspx?e=UNEP-CHW-IMPL-CONVTEXT-2025.English.pdf"
+        }
+      ],
+      "status": "not_in_force",
+      "status_note": "Adopted on 10 December 1999 and not in force as at the 2025 booklet's cut-off: the publication states that the Protocol 'has yet to enter into force'. Article 29(1) requires twenty instruments for entry into force.",
+      "subjects": [
+        "hazardous-waste",
+        "liability",
+        "compensation",
+        "transboundary-movement",
+        "environmental-protection"
+      ],
+      "title": {
+        "english": "Basel Protocol on Liability and Compensation for Damage Resulting from Transboundary Movements of Hazardous Wastes and their Disposal",
+        "official": "Basel Protocol on Liability and Compensation for Damage Resulting from Transboundary Movements of Hazardous Wastes and their Disposal",
+        "other": [],
+        "short": "Basel Protocol on Liability and Compensation"
+      },
+      "verification": {
+        "checks": [
+          {
+            "check": "Booklet introduction read for adoption and status.",
+            "date": "2026-12-01",
+            "result": "Adopted at the fifth meeting of the Conference of the Parties on 10 December 1999 and 'has yet to enter into force' at the publication's cut-off."
+          },
+          {
+            "check": "Final clauses read from the stored text.",
+            "date": "2026-12-01",
+            "result": "Article 29 states the entry-into-force rule; Article 32 names the Secretary-General as depositary; Article 33 lists the six authentic texts."
+          },
+          {
+            "check": "Full text acquired, hashed and segmented.",
+            "date": "2026-12-01",
+            "result": "Pages 75-93 of the official 2025 booklet (SHA-256 5359f3c31ec537e5afcd28273d7441d710f65ff4b36f4accd74ee7a59d98b75b) extracted into text/en.txt and segmented into 33 articles and the annexes."
+          },
+          {
+            "check": "Page images compared with the extracted text.",
+            "date": "2026-12-01",
+            "result": "Not performed; the record stays at metadata_verified."
+          }
+        ],
+        "level": "metadata_verified",
+        "notes": "The Protocol has never been in force, so no Party has an entry-into-force date; the corpus says so rather than leaving the field empty."
+      },
+      "versions": [
+        {
+          "authenticity": {
+            "note": "The booklet states that it is published for information only and does not substitute the original authentic texts deposited with the Secretary-General.",
+            "status": "publication_for_information"
+          },
+          "date": "2026-10",
+          "extraction": {
+            "note": "Pages 75-90 carry the Protocol's preamble and Articles 1-33; pages 91-93 carry Annexes A and B. The booklet's running header and page number are removed and kept in pages.json. Footnote text printed at the foot of a page is not separated from the body, because the text layer reports every fragment at font size 1.0 in a rotated coordinate space.",
+            "ranges": [
+              {
+                "from": 75,
+                "to": 90
+              },
+              {
+                "from": 91,
+                "to": 93
+              }
+            ],
+            "strip_header": "^\\s*(?:BASEL CONVENTION\\s*\\|\\s*(\\d+)|(\\d+)\\s*\\|\\s*BASEL CONVENTION)\\s*$",
+            "tool": "pypdf 6.1.1"
+          },
+          "id": "2025-revised",
+          "incorporates": "The Protocol as adopted on 10 December 1999, without amendments.",
+          "label": "Text and Annexes, as printed in the 2025 booklet",
+          "languages": [
+            "en"
+          ],
+          "publication": "UNEP/BRS/2025/5/Rev.1, designed and printed at United Nations, Geneva, October 2026 (pages 73-91 of the booklet)",
+          "revision": "2025",
+          "segmentation": {
+            "annex_entries": {
+              "B": {
+                "headers": [
+                  "Paragraph",
+                  "Financial limit"
+                ],
+                "headers_source": "editorial",
+                "pattern": "^(?P<code>\\d{1,2})\\.\\s+(?P<text>.*)$",
+                "row": [
+                  "{code}",
+                  "{text}"
+                ],
+                "sequence": true
+              }
+            },
+            "annex_heading": "^ANNEX\\s+(?P<label>[IVX]+(?:\\s+[AB])?|[AB])(?P<marks>\\d{1,2})?\\s*$",
+            "article_heading": "^ARTICLE\\s+(?P<number>\\d+[A-Z]?)\\s*$",
+            "mode": "treaty"
+          },
+          "source_id": "unep-chw-convtext-2025-en",
+          "text_file": "text/en.txt"
+        }
+      ]
+    },
+    {
+      "adoption": {
+        "body": "Conference of the Parties to the Basel Convention, fourteenth meeting",
+        "date": "2019",
+        "decision": "BC-14/12",
+        "place": null,
+        "source_ids": [
+          "unep-chw-convtext-2025-en",
+          "unep-chw-cop14-bc-14-12-en"
+        ]
+      },
+      "aliases": [
+        "Plastic Waste Amendments",
+        "BC-14/12",
+        "Decision BC-14/12"
+      ],
+      "binding_status": "binding",
+      "category": "cop_decision",
+      "dates": {
+        "adopted": "2019",
+        "entered_into_force": "2021-01-01",
+        "notes": "The booklet's introduction records that the fourteenth meeting adopted the plastic-waste amendments in 2019 and that the entries became effective on 1 January 2021. The decision document stored here does not print the day of adoption, so the corpus records the year only and does not assert a day.",
+        "opened_for_signature": null,
+        "verified_on": "2026-12-01"
+      },
+      "entry_into_force": {
+        "general": {
+          "basis_unit": "basel-convention-1989--2025-revised--a18",
+          "date": "2021-01-01",
+          "rule": "Annex amendments enter into force for Parties that have not notified an objection, under Article 18(2)(b) and (c) of the Convention.",
+          "source_ids": [
+            "unep-chw-convtext-2025-en"
+          ]
+        },
+        "notes": "The date recorded is the date on which the amendments took effect, not a deposit date.",
+        "per_party": {
+          "basis_unit": "basel-convention-1989--2025-revised--a18",
+          "captured": false,
+          "note": "Objections and per-Party application dates are not captured.",
+          "rule": "The same tacit-acceptance procedure applies to every Party; a Party that objects is not bound.",
+          "source_ids": [
+            "unep-chw-convtext-2025-en"
+          ]
+        }
+      },
+      "gaps": [
+        "The day of adoption is not recorded: the stored decision does not print it and no other acquired source states it.",
+        "Objections notified by Parties under Article 18(2)(b) are not captured.",
+        "Only the English text was acquired.",
+        "The decision's footnotes remain in the page text flow with the paragraphs."
+      ],
+      "id": "cop-decision-bc-14-12-2019",
+      "instrument_type": "decision",
+      "issuer": [
+        {
+          "name": "Conference of the Parties to the Basel Convention, fourteenth meeting",
+          "role": "issuer",
+          "url": "https://www.basel.int/TheConvention/ConferenceoftheParties/OverviewandMandate/tabid/1316/Default.aspx"
+        }
+      ],
+      "languages": {
+        "authentic": [
+          "en"
+        ],
+        "locator": "The stored PDF is the English text.",
+        "note": "Only the English text of the decision was acquired; other language versions issued by the Secretariat were not examined.",
+        "source_ids": [
+          "unep-chw-cop14-bc-14-12-en"
+        ],
+        "stored": [
+          "en"
+        ],
+        "translations": []
+      },
+      "legal_form": {
+        "qualification": "mixed",
+        "rationale": "A decision of the Conference of the Parties adopted under Article 18 of the Convention. It binds Parties through the annex amendments it adopts, which enter into force under the procedure in Article 18(2); it does not create obligations independent of the Convention.",
+        "source_ids": [
+          "unep-chw-cop14-bc-14-12-en"
+        ]
+      },
+      "parties": {
+        "act": "resolution",
+        "as_of": "2026-12-01",
+        "counts": {},
+        "declarations": [],
+        "entries": [],
+        "reservations": [],
+        "source_ids": [
+          "unep-chw-convtext-2025-en"
+        ],
+        "summary": "Decisions of the Conference of the Parties are adopted by the Parties; no separate signature or ratification is recorded.",
+        "unknowns": [
+          "Any objections notified under Article 18(2)(b) are not captured."
+        ]
+      },
+      "provenance": {
+        "discovered_via": "Decision document linked from the Convention's plastic-waste pages and confirmed by the 2025 booklet's introduction.",
+        "notes": null,
+        "search_dates": [
+          "2026-12-01"
+        ]
+      },
+      "relations": [
+        {
+          "id": "basel-convention-1989",
+          "note": "Amends Annexes II, VIII and IX to the Convention on plastic waste, effective 1 January 2021.",
+          "relation": "amends"
+        }
+      ],
+      "rights": {
+        "licence": "UNEP Secretariat document",
+        "note": "The decision is published by the Secretariat as an official document. The stored copy is unaltered; reuse beyond reading follows the Secretariat's terms.",
+        "status": "public_official_text",
+        "url": "https://www.basel.int/TheConvention/ConferenceoftheParties/ReportsandDecisions/tabid/1318/Default.aspx"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-01",
+          "http_status": 200,
+          "id": "unep-chw-cop14-bc-14-12-en",
+          "kind": "official_primary",
+          "language": "en",
+          "local_path": "sources/unep-chw-cop14-bc-14-12-en/UNEP-CHW-COP.14-BC-14-12.English.pdf",
+          "note": "Official English text of decision BC-14/12, two pages, stored unaltered.",
+          "publisher": "Secretariat of the Basel Convention (UNEP)",
+          "sha256": "e68971ea84f3857eb85594b55c5472c5fc4da4372e4bc035400dc44ca222e87c",
+          "url": "https://www.basel.int/Portals/4/download.aspx?d=UNEP-CHW-COP.14-BC-14-12.English.pdf"
+        },
+        {
+          "accessed": "2026-12-01",
+          "http_status": 200,
+          "id": "unep-chw-convtext-2025-en",
+          "kind": "official_primary",
+          "language": "en",
+          "local_path": "sources/unep-chw-convtext-2025-en/UNEP-CHW-IMPL-CONVTEXT-2025.English.pdf",
+          "note": "The booklet's introduction (printed page 3) is the source for the amendments' effective date.",
+          "publisher": "Secretariat of the Basel Convention (UNEP)",
+          "sha256": "5359f3c31ec537e5afcd28273d7441d710f65ff4b36f4accd74ee7a59d98b75b",
+          "url": "https://www.basel.int/Portals/4/download.aspx?e=UNEP-CHW-IMPL-CONVTEXT-2025.English.pdf"
+        }
+      ],
+      "status": "adopted",
+      "status_note": "Adopted at the fourteenth meeting of the Conference of the Parties. The annex amendments it sets out became effective on 1 January 2021; the decision itself is a decision of the Parties, not a treaty.",
+      "subjects": [
+        "hazardous-waste",
+        "plastic-waste",
+        "annex-amendment",
+        "waste-management"
+      ],
+      "title": {
+        "english": "BC-14/12: Amendments to Annexes II, VIII and IX to the Basel Convention",
+        "official": "BC-14/12: Amendments to Annexes II, VIII and IX to the Basel Convention",
+        "other": [],
+        "short": "BC-14/12 (plastic waste amendments)"
+      },
+      "verification": {
+        "checks": [
+          {
+            "check": "Decision text read.",
+            "date": "2026-12-01",
+            "result": "Paragraph 1 adds entry Y48 to Annex II, paragraph 2 inserts A3210 in Annex VIII, paragraphs 3 and 4 amend Annex IX (B3010 and the new B3011)."
+          },
+          {
+            "check": "Effective date checked against the Convention's own publication.",
+            "date": "2026-12-01",
+            "result": "The 2025 booklet states that the plastic-waste amendments became effective on 1 January 2021."
+          },
+          {
+            "check": "Day of adoption.",
+            "date": "2026-12-01",
+            "result": "Not printed in the stored decision and not captured; only the year 2019 is recorded."
+          }
+        ],
+        "level": "metadata_verified",
+        "notes": "The decision's numbering is the Secretariat's (BC-14/12), not a treaty article number."
+      },
+      "versions": [
+        {
+          "authenticity": {
+            "note": "The stored PDF is the Secretariat's English issue of the decision, downloaded from the Convention's website.",
+            "status": "official_issue"
+          },
+          "date": "2019",
+          "extraction": {
+            "note": "Two pages, extracted whole. The decision's footnotes are printed at the foot of each page and remain in the page's text flow.",
+            "ranges": [
+              {
+                "from": 1,
+                "to": 2
+              }
+            ],
+            "tool": "pypdf 6.1.1"
+          },
+          "id": "2019",
+          "incorporates": "The decision as adopted; no later amendment.",
+          "label": "Decision BC-14/12, English text as issued",
+          "languages": [
+            "en"
+          ],
+          "publication": "UNEP/CHW.14/27, annex I (cited in the decision's own footnote 1)",
+          "segmentation": {
+            "mode": "numbered",
+            "paragraph_heading": "^(?P<number>\\d{1,2})\\.\\s+",
+            "prefix": "BC-14/12"
+          },
+          "source_id": "unep-chw-cop14-bc-14-12-en",
+          "text_file": "text/en.txt"
+        }
+      ]
+    },
+    {
+      "adoption": {
+        "body": "Conference of the Parties to the Basel Convention, seventeenth meeting",
+        "date": "2025-05-09",
+        "decision": "BC-17/15",
+        "place": null,
+        "source_ids": [
+          "unep-chw-cop17-bc-17-15-en",
+          "unep-chw-convtext-2025-en"
+        ]
+      },
+      "aliases": [
+        "BC-17/15",
+        "Decision BC-17/15",
+        "Annex IV amendment 2025"
+      ],
+      "binding_status": "binding",
+      "category": "cop_decision",
+      "dates": {
+        "adopted": "2025-05-09",
+        "entered_into_force": "2030-01-01",
+        "notes": "Adopted on 9 May 2025, a date printed in the Secretariat's note in the 2025 booklet ('By decision BC-17/15 of 9 May 2025'). The decision itself fixes 1 January 2030 as the date on which the amendment becomes effective.",
+        "opened_for_signature": null,
+        "verified_on": "2026-12-01"
+      },
+      "entry_into_force": {
+        "general": {
+          "basis_unit": "basel-convention-1989--2025-revised--a18",
+          "date": "2030-01-01",
+          "rule": "Depositary communication on 1 July 2029; the amendment becomes effective on 1 January 2030 under Article 18(2)(b) and (c).",
+          "source_ids": [
+            "unep-chw-cop17-bc-17-15-en"
+          ]
+        },
+        "notes": "The date is prospective: it is the date the decision itself fixes, not a date that has occurred.",
+        "per_party": {
+          "basis_unit": "basel-convention-1989--2025-revised--a18",
+          "captured": false,
+          "note": "No per-Party application date exists before the communication and none is asserted.",
+          "rule": "Tacit acceptance applies to every Party; a Party that notifies an objection within six months of the communication is not bound.",
+          "source_ids": [
+            "unep-chw-cop17-bc-17-15-en"
+          ]
+        }
+      },
+      "gaps": [
+        "The amendment is not yet effective and is not part of the stored consolidated text; its entry into force is a declared future date.",
+        "Objections notified after the Depositary's communication are not captured.",
+        "Only the English text was acquired."
+      ],
+      "id": "cop-decision-bc-17-15-2025",
+      "instrument_type": "decision",
+      "issuer": [
+        {
+          "name": "Conference of the Parties to the Basel Convention, seventeenth meeting",
+          "role": "issuer",
+          "url": "https://www.basel.int/TheConvention/ConferenceoftheParties/OverviewandMandate/tabid/1316/Default.aspx"
+        }
+      ],
+      "languages": {
+        "authentic": [
+          "en"
+        ],
+        "locator": "The stored PDF is the English text.",
+        "note": "Only the English text of the decision was acquired.",
+        "source_ids": [
+          "unep-chw-cop17-bc-17-15-en"
+        ],
+        "stored": [
+          "en"
+        ],
+        "translations": []
+      },
+      "legal_form": {
+        "qualification": "mixed",
+        "rationale": "A decision of the Conference of the Parties replacing Annex IV to the Convention. It takes effect through Article 18(2)(b) and (c) of the Convention, which the decision itself cites: the Depositary communicates the adoption on 1 July 2029 so that the amendment becomes effective on 1 January 2030.",
+        "source_ids": [
+          "unep-chw-cop17-bc-17-15-en"
+        ]
+      },
+      "parties": {
+        "act": "resolution",
+        "as_of": "2026-12-01",
+        "counts": {},
+        "declarations": [],
+        "entries": [],
+        "reservations": [],
+        "source_ids": [
+          "unep-chw-cop17-bc-17-15-en"
+        ],
+        "summary": "Adopted by the Parties; no signature or ratification is recorded for a decision.",
+        "unknowns": [
+          "Objections that may be notified after the Depositary's communication are not captured."
+        ]
+      },
+      "provenance": {
+        "discovered_via": "Cited in the 2025 booklet's Secretariat note under Annex IV and linked from the Convention's text page.",
+        "notes": null,
+        "search_dates": [
+          "2026-12-01"
+        ]
+      },
+      "relations": [
+        {
+          "id": "basel-convention-1989",
+          "note": "Replaces Annex IV (disposal operations), effective 1 January 2030.",
+          "relation": "amends"
+        }
+      ],
+      "rights": {
+        "licence": "UNEP Secretariat document",
+        "note": "Official document of the Secretariat, stored unaltered; reuse beyond reading follows the Secretariat's terms.",
+        "status": "public_official_text",
+        "url": "https://www.basel.int/TheConvention/ConferenceoftheParties/ReportsandDecisions/tabid/1318/Default.aspx"
+      },
+      "sources": [
+        {
+          "accessed": "2026-12-01",
+          "http_status": 200,
+          "id": "unep-chw-cop17-bc-17-15-en",
+          "kind": "official_primary",
+          "language": "en",
+          "local_path": "sources/unep-chw-cop17-bc-17-15-en/UNEP-CHW-COP.17-BC-17-15.English.pdf",
+          "note": "Official English text of decision BC-17/15, two pages, stored unaltered.",
+          "publisher": "Secretariat of the Basel Convention (UNEP)",
+          "sha256": "5a0d83a3989221625ee18217a628070d3ee4c24636e697797f8e6fd5fa7f4ed0",
+          "url": "https://www.basel.int/Portals/4/download.aspx?d=UNEP-CHW-COP.17-BC-17-15.English.pdf"
+        }
+      ],
+      "status": "adopted",
+      "status_note": "Adopted on 9 May 2025 at the seventeenth meeting of the Conference of the Parties. The amendment it sets out becomes effective on 1 January 2030 and is not part of the 2025 consolidated text.",
+      "subjects": [
+        "hazardous-waste",
+        "disposal-operations",
+        "annex-amendment",
+        "waste-management"
+      ],
+      "title": {
+        "english": "BC-17/15: Amendment to Annex IV to the Basel Convention",
+        "official": "BC-17/15: Amendment to Annex IV to the Basel Convention",
+        "other": [],
+        "short": "BC-17/15 (Annex IV amendment)"
+      },
+      "verification": {
+        "checks": [
+          {
+            "check": "Decision text read.",
+            "date": "2026-12-01",
+            "result": "Paragraph 1 replaces Annex IV in its entirety (Sections A and B, operations D1-D15 and R1-R14); paragraph 2 requests the Depositary to communicate the adoption on 1 July 2029 so that the amendment becomes effective on 1 January 2030."
+          },
+          {
+            "check": "Adoption date checked against the Convention's own publication.",
+            "date": "2026-12-01",
+            "result": "The 2025 booklet's Secretariat note under Annex IV reads 'By decision BC-17/15 of 9 May 2025'."
+          },
+          {
+            "check": "Relationship to the stored consolidated text.",
+            "date": "2026-12-01",
+            "result": "The booklet states that its text does not reflect the amendment adopted by decision BC-17/15; the corpus keeps the two apart."
+          }
+        ],
+        "level": "metadata_verified",
+        "notes": "The amendment is prospective; a citation to the current Annex IV must say which text it means."
+      },
+      "versions": [
+        {
+          "authenticity": {
+            "note": "The stored PDF is the Secretariat's English issue of the decision.",
+            "status": "official_issue"
+          },
+          "date": "2025",
+          "extraction": {
+            "note": "Two pages, extracted whole. Paragraph 1 contains the replacement Annex IV in full, from 'A. Operations which do not lead to...' to the final R14 entry.",
+            "ranges": [
+              {
+                "from": 1,
+                "to": 2
+              }
+            ],
+            "tool": "pypdf 6.1.1"
+          },
+          "id": "2025",
+          "incorporates": "The decision as adopted; no later amendment.",
+          "label": "Decision BC-17/15, English text as issued",
+          "languages": [
+            "en"
+          ],
+          "publication": "UNEP/CHW.17/13/Add.1 (cited in the decision's own footnote 1)",
+          "segmentation": {
+            "mode": "numbered",
+            "paragraph_heading": "^(?P<number>\\d{1,2})\\.\\s+",
+            "prefix": "BC-17/15"
+          },
+          "source_id": "unep-chw-cop17-bc-17-15-en",
+          "text_file": "text/en.txt"
+        }
+      ]
+    }
+  ],
+  "units_by_instrument": {
+    "basel-convention-1989": {
+      "2025-revised": 293
+    },
+    "basel-protocol-liability-1999": {
+      "2025-revised": 109
+    },
+    "cop-decision-bc-14-12-2019": {
+      "2019": 5
+    },
+    "cop-decision-bc-17-15-2025": {
+      "2025": 3
+    }
+  }
+}

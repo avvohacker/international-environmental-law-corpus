@@ -1,0 +1,15 @@
+6f1ead426c4b996feed6829d9275ad3b78d7fe770a4edac31c1fb3ecd12cf1d3  corpus/basel-convention-1989/versions/2025-revised/pages.json
+ad130257af9d549eaf1b94986e66f6712a595fc6a0a327a3a0e7e433d32eb4f4  corpus/basel-convention-1989/versions/2025-revised/text/en.txt
+e4cc5037b412fd756324aeb78dd0ba27dbc3d5ecd267bddc74be7f42bee0bc9e  corpus/basel-convention-1989/versions/2025-revised/units.jsonl
+8e425b7c11c9a61eb8485bd4801bdc9fa0439f42bef8b50c586dca2b7c4f39a9  corpus/basel-protocol-liability-1999/versions/2025-revised/pages.json
+aa3ed66fd0ad9b603138a6b53008e1ccc2bf6e1747b581c67def53619275e691  corpus/basel-protocol-liability-1999/versions/2025-revised/text/en.txt
+284ec23dc28b556a6b454412d8506aed7b784d8b86ac9319b7d36ca45cec1020  corpus/basel-protocol-liability-1999/versions/2025-revised/units.jsonl
+88449d9957a729c413af1eb0ed2c4cd2cfed652e001caeca24acc5248a9cf41c  corpus/cop-decision-bc-14-12-2019/versions/2019/pages.json
+f5d3bb2e1da4038161d26167d44846c997bfeab199f9901610375604b5c38f2a  corpus/cop-decision-bc-14-12-2019/versions/2019/text/en.txt
+1ddec5873dd23fc3b9d4c7a0a75bb4b792fc4cdd1c41d08615cb7c97b2054001  corpus/cop-decision-bc-14-12-2019/versions/2019/units.jsonl
+1f6325dbabe9801f4f83207b264bbea55085b1c71bb7dd0f08d503e54859058c  corpus/cop-decision-bc-17-15-2025/versions/2025/pages.json
+2c7502506c77c53a887c4018c4cf1fe7f45d0fff52b565e6097cf331eb31a591  corpus/cop-decision-bc-17-15-2025/versions/2025/text/en.txt
+020790f36df837a461898410e2b2353122738722f7cd0d24ac39b7d8266376e8  corpus/cop-decision-bc-17-15-2025/versions/2025/units.jsonl
+5359f3c31ec537e5afcd28273d7441d710f65ff4b36f4accd74ee7a59d98b75b  sources/unep-chw-convtext-2025-en/UNEP-CHW-IMPL-CONVTEXT-2025.English.pdf
+e68971ea84f3857eb85594b55c5472c5fc4da4372e4bc035400dc44ca222e87c  sources/unep-chw-cop14-bc-14-12-en/UNEP-CHW-COP.14-BC-14-12.English.pdf
+5a0d83a3989221625ee18217a628070d3ee4c24636e697797f8e6fd5fa7f4ed0  sources/unep-chw-cop17-bc-17-15-en/UNEP-CHW-COP.17-BC-17-15.English.pdf

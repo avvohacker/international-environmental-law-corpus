@@ -1,0 +1,211 @@
+{
+  "id": "cop-decision-bc-14-12-2019",
+  "title": {
+    "official": "BC-14/12: Amendments to Annexes II, VIII and IX to the Basel Convention",
+    "short": "BC-14/12 (plastic waste amendments)",
+    "english": "BC-14/12: Amendments to Annexes II, VIII and IX to the Basel Convention",
+    "other": []
+  },
+  "aliases": [
+    "Plastic Waste Amendments",
+    "BC-14/12",
+    "Decision BC-14/12"
+  ],
+  "subjects": [
+    "hazardous-waste",
+    "plastic-waste",
+    "annex-amendment",
+    "waste-management"
+  ],
+  "category": "cop_decision",
+  "instrument_type": "decision",
+  "binding_status": "binding",
+  "status": "adopted",
+  "status_note": "Adopted at the fourteenth meeting of the Conference of the Parties. The annex amendments it sets out became effective on 1 January 2021; the decision itself is a decision of the Parties, not a treaty.",
+  "legal_form": {
+    "qualification": "mixed",
+    "rationale": "A decision of the Conference of the Parties adopted under Article 18 of the Convention. It binds Parties through the annex amendments it adopts, which enter into force under the procedure in Article 18(2); it does not create obligations independent of the Convention.",
+    "source_ids": [
+      "unep-chw-cop14-bc-14-12-en"
+    ]
+  },
+  "issuer": [
+    {
+      "name": "Conference of the Parties to the Basel Convention, fourteenth meeting",
+      "role": "issuer",
+      "url": "https://www.basel.int/TheConvention/ConferenceoftheParties/OverviewandMandate/tabid/1316/Default.aspx"
+    }
+  ],
+  "adoption": {
+    "body": "Conference of the Parties to the Basel Convention, fourteenth meeting",
+    "decision": "BC-14/12",
+    "date": "2019",
+    "place": null,
+    "source_ids": [
+      "unep-chw-convtext-2025-en",
+      "unep-chw-cop14-bc-14-12-en"
+    ]
+  },
+  "dates": {
+    "adopted": "2019",
+    "opened_for_signature": null,
+    "entered_into_force": "2021-01-01",
+    "verified_on": "2026-12-01",
+    "notes": "The booklet's introduction records that the fourteenth meeting adopted the plastic-waste amendments in 2019 and that the entries became effective on 1 January 2021. The decision document stored here does not print the day of adoption, so the corpus records the year only and does not assert a day."
+  },
+  "entry_into_force": {
+    "general": {
+      "date": "2021-01-01",
+      "rule": "Annex amendments enter into force for Parties that have not notified an objection, under Article 18(2)(b) and (c) of the Convention.",
+      "basis_unit": "basel-convention-1989--2025-revised--a18",
+      "source_ids": [
+        "unep-chw-convtext-2025-en"
+      ]
+    },
+    "per_party": {
+      "rule": "The same tacit-acceptance procedure applies to every Party; a Party that objects is not bound.",
+      "basis_unit": "basel-convention-1989--2025-revised--a18",
+      "captured": false,
+      "note": "Objections and per-Party application dates are not captured.",
+      "source_ids": [
+        "unep-chw-convtext-2025-en"
+      ]
+    },
+    "notes": "The date recorded is the date on which the amendments took effect, not a deposit date."
+  },
+  "parties": {
+    "act": "resolution",
+    "as_of": "2026-12-01",
+    "summary": "Decisions of the Conference of the Parties are adopted by the Parties; no separate signature or ratification is recorded.",
+    "counts": {},
+    "entries": [],
+    "reservations": [],
+    "declarations": [],
+    "unknowns": [
+      "Any objections notified under Article 18(2)(b) are not captured."
+    ],
+    "source_ids": [
+      "unep-chw-convtext-2025-en"
+    ]
+  },
+  "languages": {
+    "authentic": [
+      "en"
+    ],
+    "stored": [
+      "en"
+    ],
+    "translations": [],
+    "note": "Only the English text of the decision was acquired; other language versions issued by the Secretariat were not examined.",
+    "source_ids": [
+      "unep-chw-cop14-bc-14-12-en"
+    ],
+    "locator": "The stored PDF is the English text."
+  },
+  "versions": [
+    {
+      "id": "2019",
+      "label": "Decision BC-14/12, English text as issued",
+      "date": "2019",
+      "publication": "UNEP/CHW.14/27, annex I (cited in the decision's own footnote 1)",
+      "incorporates": "The decision as adopted; no later amendment.",
+      "languages": [
+        "en"
+      ],
+      "source_id": "unep-chw-cop14-bc-14-12-en",
+      "text_file": "text/en.txt",
+      "authenticity": {
+        "status": "official_issue",
+        "note": "The stored PDF is the Secretariat's English issue of the decision, downloaded from the Convention's website."
+      },
+      "extraction": {
+        "tool": "pypdf 6.1.1",
+        "ranges": [
+          {
+            "from": 1,
+            "to": 2
+          }
+        ],
+        "note": "Two pages, extracted whole. The decision's footnotes are printed at the foot of each page and remain in the page's text flow."
+      },
+      "segmentation": {
+        "mode": "numbered",
+        "prefix": "BC-14/12",
+        "paragraph_heading": "^(?P<number>\\d{1,2})\\.\\s+"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "unep-chw-cop14-bc-14-12-en",
+      "kind": "official_primary",
+      "publisher": "Secretariat of the Basel Convention (UNEP)",
+      "url": "https://www.basel.int/Portals/4/download.aspx?d=UNEP-CHW-COP.14-BC-14-12.English.pdf",
+      "accessed": "2026-12-01",
+      "http_status": 200,
+      "language": "en",
+      "sha256": "e68971ea84f3857eb85594b55c5472c5fc4da4372e4bc035400dc44ca222e87c",
+      "local_path": "sources/unep-chw-cop14-bc-14-12-en/UNEP-CHW-COP.14-BC-14-12.English.pdf",
+      "note": "Official English text of decision BC-14/12, two pages, stored unaltered."
+    },
+    {
+      "id": "unep-chw-convtext-2025-en",
+      "kind": "official_primary",
+      "publisher": "Secretariat of the Basel Convention (UNEP)",
+      "url": "https://www.basel.int/Portals/4/download.aspx?e=UNEP-CHW-IMPL-CONVTEXT-2025.English.pdf",
+      "accessed": "2026-12-01",
+      "http_status": 200,
+      "language": "en",
+      "sha256": "5359f3c31ec537e5afcd28273d7441d710f65ff4b36f4accd74ee7a59d98b75b",
+      "local_path": "sources/unep-chw-convtext-2025-en/UNEP-CHW-IMPL-CONVTEXT-2025.English.pdf",
+      "note": "The booklet's introduction (printed page 3) is the source for the amendments' effective date."
+    }
+  ],
+  "rights": {
+    "status": "public_official_text",
+    "licence": "UNEP Secretariat document",
+    "note": "The decision is published by the Secretariat as an official document. The stored copy is unaltered; reuse beyond reading follows the Secretariat's terms.",
+    "url": "https://www.basel.int/TheConvention/ConferenceoftheParties/ReportsandDecisions/tabid/1318/Default.aspx"
+  },
+  "verification": {
+    "level": "metadata_verified",
+    "checks": [
+      {
+        "check": "Decision text read.",
+        "date": "2026-12-01",
+        "result": "Paragraph 1 adds entry Y48 to Annex II, paragraph 2 inserts A3210 in Annex VIII, paragraphs 3 and 4 amend Annex IX (B3010 and the new B3011)."
+      },
+      {
+        "check": "Effective date checked against the Convention's own publication.",
+        "date": "2026-12-01",
+        "result": "The 2025 booklet states that the plastic-waste amendments became effective on 1 January 2021."
+      },
+      {
+        "check": "Day of adoption.",
+        "date": "2026-12-01",
+        "result": "Not printed in the stored decision and not captured; only the year 2019 is recorded."
+      }
+    ],
+    "notes": "The decision's numbering is the Secretariat's (BC-14/12), not a treaty article number."
+  },
+  "relations": [
+    {
+      "id": "basel-convention-1989",
+      "relation": "amends",
+      "note": "Amends Annexes II, VIII and IX to the Convention on plastic waste, effective 1 January 2021."
+    }
+  ],
+  "gaps": [
+    "The day of adoption is not recorded: the stored decision does not print it and no other acquired source states it.",
+    "Objections notified by Parties under Article 18(2)(b) are not captured.",
+    "Only the English text was acquired.",
+    "The decision's footnotes remain in the page text flow with the paragraphs."
+  ],
+  "provenance": {
+    "discovered_via": "Decision document linked from the Convention's plastic-waste pages and confirmed by the 2025 booklet's introduction.",
+    "search_dates": [
+      "2026-12-01"
+    ],
+    "notes": null
+  }
+}

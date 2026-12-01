@@ -1,0 +1,184 @@
+{
+  "id": "basel-ban-amendment-1995",
+  "title": {
+    "official": "Amendment to the Basel Convention on the Control of Transboundary Movements of Hazardous Wastes and their Disposal adopted by decision III/1 (Ban Amendment)",
+    "short": "Basel Ban Amendment",
+    "english": "Amendment to the Basel Convention ... adopted by decision III/1 (Ban Amendment)",
+    "other": []
+  },
+  "aliases": [
+    "Ban Amendment",
+    "Basel Ban",
+    "Decision III/1 amendment"
+  ],
+  "subjects": [
+    "hazardous-waste",
+    "export-ban",
+    "amendment",
+    "transboundary-movement"
+  ],
+  "category": "treaty_amendment",
+  "instrument_type": "amendment",
+  "binding_status": "binding",
+  "status": "in_force",
+  "status_note": "In force since 5 December 2019 (booklet, printed page 3). For any Party that accepted it later, Article 17(5) sets the date at the ninetieth day after its own instrument of acceptance.",
+  "legal_form": {
+    "qualification": "treaty",
+    "rationale": "An amendment to the Convention adopted under Article 17 by decision III/1 of the third meeting of the Conference of the Parties. It inserts a new preambular paragraph 7 bis, a new Article 4A and a new Annex VII. Its text is carried in the consolidated Convention; the decision itself is a scanned document without a text layer.",
+    "source_ids": [
+      "unep-chw-convtext-2025-en"
+    ]
+  },
+  "issuer": [
+    {
+      "name": "Conference of the Parties to the Basel Convention, third meeting",
+      "role": "issuer",
+      "url": "https://www.basel.int/TheConvention/ConferenceoftheParties/OverviewandMandate/tabid/1316/Default.aspx"
+    }
+  ],
+  "adoption": {
+    "body": "Conference of the Parties to the Basel Convention, third meeting",
+    "decision": "III/1",
+    "date": "1995-09-22",
+    "place": null,
+    "source_ids": [
+      "unep-chw-convtext-2025-en",
+      "basel-decision-iii-1-1995"
+    ]
+  },
+  "dates": {
+    "adopted": "1995-09-22",
+    "opened_for_signature": null,
+    "entered_into_force": "2019-12-05",
+    "verified_on": "2026-12-01",
+    "notes": "Adopted by decision III/1 on 22 September 1995 (Secretariat notes in the 2025 booklet under Article 4A and Annex VII). Entered into force on 5 December 2019 (booklet, printed page 3)."
+  },
+  "entry_into_force": {
+    "general": {
+      "date": "2019-12-05",
+      "rule": "Ninetieth day after the Depositary received instruments of acceptance from three-fourths of the Parties that had accepted the amendment, under Article 17(5).",
+      "basis_unit": "basel-convention-1989--2025-revised--a17",
+      "source_ids": [
+        "unep-chw-convtext-2025-en"
+      ]
+    },
+    "per_party": {
+      "rule": "Ninetieth day after that Party deposits its own instrument of ratification, approval, formal confirmation or acceptance (Article 17(5), second sentence).",
+      "basis_unit": "basel-convention-1989--2025-revised--a17",
+      "captured": false,
+      "note": "No per-Party acceptance date is stored: the depositary notifications and the Secretariat's client-side status table were not machine-readable at acquisition.",
+      "source_ids": [
+        "unep-chw-convtext-2025-en"
+      ]
+    },
+    "notes": "The general date is the date the amendment entered into force among the Parties that had accepted it; a Party that accepted it later has its own date."
+  },
+  "parties": {
+    "act": "treaty_signature",
+    "as_of": "2026-12-01",
+    "summary": "No acceptance count is asserted. The Secretariat publishes the Amendment's ratifications in a client-side table that was not machine-readable at acquisition.",
+    "counts": {},
+    "entries": [],
+    "reservations": [],
+    "declarations": [],
+    "unknowns": [
+      "Number of Parties that have accepted the amendment is not captured.",
+      "Per-Party acceptance dates are not captured."
+    ],
+    "source_ids": [
+      "unep-chw-convtext-2025-en"
+    ]
+  },
+  "languages": {
+    "authentic": [
+      "ar",
+      "zh",
+      "en",
+      "fr",
+      "ru",
+      "es"
+    ],
+    "stored": [
+      "en"
+    ],
+    "translations": [],
+    "note": "The amendment is carried in the English consolidated text. Its text in the other authentic languages of the Convention was not acquired.",
+    "source_ids": [
+      "unep-chw-convtext-2025-en"
+    ],
+    "locator": "Article 4A (unit basel-convention-1989--2025-revised--a4a) and Annex VII (unit basel-convention-1989--2025-revised--annex-vii)"
+  },
+  "versions": [],
+  "sources": [
+    {
+      "id": "unep-chw-convtext-2025-en",
+      "kind": "official_primary",
+      "publisher": "Secretariat of the Basel Convention (UNEP)",
+      "url": "https://www.basel.int/Portals/4/download.aspx?e=UNEP-CHW-IMPL-CONVTEXT-2025.English.pdf",
+      "accessed": "2026-12-01",
+      "http_status": 200,
+      "language": "en",
+      "sha256": "5359f3c31ec537e5afcd28273d7441d710f65ff4b36f4accd74ee7a59d98b75b",
+      "local_path": "sources/unep-chw-convtext-2025-en/UNEP-CHW-IMPL-CONVTEXT-2025.English.pdf",
+      "note": "The amendment's operative text is reproduced in the consolidated Convention at Article 4A and Annex VII; the booklet's introduction and Secretariat notes give its adoption and entry-into-force dates."
+    },
+    {
+      "id": "basel-decision-iii-1-1995",
+      "kind": "official_primary",
+      "publisher": "Secretariat of the Basel Convention (UNEP)",
+      "url": "https://www.basel.int/Portals/4/download.aspx?d=UNEP-CHW-COP.3-BC-III-1.English.pdf",
+      "accessed": "2026-12-01",
+      "http_status": 200,
+      "language": "en",
+      "sha256": "4184fb2c4ef7d17e8e15eb25944296a08d58268d11289d28466922544cedcc54",
+      "local_path": null,
+      "note": "Decision III/1 as issued. The PDF is a two-page scan with no text layer (every page extracts zero characters), so it is registered but not stored or segmented; its operative words are cited from the consolidated text."
+    }
+  ],
+  "rights": {
+    "status": "reuse_permitted",
+    "licence": "Secretariat of the Basel Convention (SBC) booklet terms, 2025",
+    "note": "The consolidated text is reproduced under the booklet's educational and non-profit terms with acknowledgement. The scanned decision is not stored.",
+    "url": "https://www.basel.int/Portals/4/download.aspx?e=UNEP-CHW-IMPL-CONVTEXT-2025.English.pdf"
+  },
+  "verification": {
+    "level": "metadata_verified",
+    "checks": [
+      {
+        "check": "Adoption date and content read from the Secretariat's notes in the consolidated text.",
+        "date": "2026-12-01",
+        "result": "Note 3 under Article 4A and note 17 under Annex VII: 'added by decision III/1 of 22 September 1995'; the introduction adds the entry into force on 5 December 2019."
+      },
+      {
+        "check": "Decision PDF inspected for text.",
+        "date": "2026-12-01",
+        "result": "Both pages yield zero characters under pypdf 6.1.1: the document is a scan. It is therefore not treated as citable text."
+      },
+      {
+        "check": "Amendment text located in the consolidated text.",
+        "date": "2026-12-01",
+        "result": "Article 4A and Annex VII are present as units of the Convention's 2025 text; Annex VII is printed without the list of States it names."
+      }
+    ],
+    "notes": "The amendment is cited through the consolidated text, not through the scan."
+  },
+  "relations": [
+    {
+      "id": "basel-convention-1989",
+      "relation": "amends",
+      "note": "Inserts preambular paragraph 7 bis, Article 4A and Annex VII; in force since 5 December 2019."
+    }
+  ],
+  "gaps": [
+    "No text of the amendment is stored: the Secretariat's decision PDF is a scan without a text layer, and the operative words are reproduced in the consolidated Convention instead.",
+    "Per-Party acceptance dates are not captured.",
+    "Annex VII, as printed in the booklet, does not reproduce the list of Parties and States to which Article 4A applies."
+  ],
+  "provenance": {
+    "discovered_via": "Secretariat notes under Article 4A and Annex VII in the consolidated text; decision document linked from the Convention's amendments page.",
+    "search_dates": [
+      "2026-12-01"
+    ],
+    "notes": null
+  }
+}
