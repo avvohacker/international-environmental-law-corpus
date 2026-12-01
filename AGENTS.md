@@ -79,12 +79,6 @@ python3 tools/cite.py <id> --label "<label>"
 * **Do not rewrite history.** No amend, no rebase, no force-push, no history
   rewriting to remove an attribution: if one is found in an existing commit, say
   so and let the owner decide.
-* **On automatic pushes.** In the other repositories of this family a request to
-  edit authorises both the commit and the push to `main`; that convention is
-  recorded here so an agent moving between them does not assume it travels. This
-  repository is the exception: work is left as local changes, and publishing
-  requires the owner's explicit authorisation. Nothing is pushed on the strength
-  of an edit request alone.
 * Do not commit caches, virtual environments, secrets or files outside the
   repository. `sources/` is committed only where the rights note allows it, and
   every stored file is registered with its hash.
