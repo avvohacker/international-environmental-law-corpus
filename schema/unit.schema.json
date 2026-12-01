@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://avvohacker.github.io/international-environmental-law-corpus/unit.schema.json",
+  "title": "Citable unit",
+  "description": "One addressable passage of one version of one instrument. Generated from the reference text; never authored by hand.",
+  "type": "object",
+  "required": [
+    "unit_id",
+    "instrument_id",
+    "instrument_title",
+    "version_id",
+    "language",
+    "kind",
+    "label",
+    "anchor",
+    "parent_id",
+    "char_start",
+    "char_end",
+    "locator",
+    "source_id",
+    "source_url",
+    "text",
+    "references"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "unit_id": {"type": "string", "pattern": "^[a-z0-9-]+--[a-z0-9.-]+--[a-z0-9-]+$"},
+    "instrument_id": {"type": "string"},
+    "instrument_title": {"type": "string"},
+    "version_id": {"type": "string"},
+    "language": {"type": "string"},
+    "kind": {
+      "enum": ["preamble", "article", "paragraph", "annex", "annex-entry", "annex-section"]
+    },
+    "label": {"type": "string", "minLength": 1},
+    "heading": {"type": "string"},
+    "anchor": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+    "parent_id": {"type": ["string", "null"]},
+    "char_start": {"type": "integer", "minimum": 0},
+    "char_end": {"type": "integer", "minimum": 1},
+    "locator": {
+      "type": "object",
+      "required": ["anchor", "char_start", "char_end", "pdf_page", "pdf_page_end", "url"],
+      "additionalProperties": false,
+      "properties": {
+        "anchor": {"type": "string"},
+        "char_start": {"type": "integer"},
+        "char_end": {"type": "integer"},
+        "pdf_page": {"type": "integer", "minimum": 1},
+        "pdf_page_end": {"type": "integer", "minimum": 1},
+        "printed_page": {"type": ["string", "null"]},
+        "printed_page_end": {"type": ["string", "null"]},
+        "url": {"type": "string", "format": "uri"}
+      }
+    },
+    "table": {
+      "type": "object",
+      "required": ["headers", "headers_source", "row"],
+      "additionalProperties": false,
+      "properties": {
+        "headers": {"type": "array", "items": {"type": "string"}},
+        "headers_source": {"enum": ["printed", "editorial"]},
+        "row": {"type": "array", "items": {"type": "string"}},
+        "section": {"type": "string"}
+      }
+    },
+    "references": {"type": "array", "items": {"type": "string"}},
+    "source_id": {"type": "string"},
+    "source_url": {"type": "string", "format": "uri"},
+    "text": {"type": "string", "minLength": 1}
+  }
+}

@@ -1,0 +1,27 @@
+name: Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install tooling
+        run: pip install -r requirements-tools.txt
+      - name: Schema, hashes, units, anchors and generated files
+        run: python3 tools/build.py --check
+      - name: Acquisition side (originals, extraction, segmentation)
+        run: make verify
+      - name: Tests
+        run: python3 -m unittest discover -s tests -v

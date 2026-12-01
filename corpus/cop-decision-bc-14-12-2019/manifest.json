@@ -1,0 +1,27 @@
+{
+  "files": [
+    {
+      "bytes": 5352,
+      "path": "corpus/cop-decision-bc-14-12-2019/versions/2019/text/en.txt",
+      "role": "text",
+      "sha256": "f5d3bb2e1da4038161d26167d44846c997bfeab199f9901610375604b5c38f2a"
+    },
+    {
+      "bytes": 575,
+      "path": "corpus/cop-decision-bc-14-12-2019/versions/2019/pages.json",
+      "role": "pages",
+      "sha256": "88449d9957a729c413af1eb0ed2c4cd2cfed652e001caeca24acc5248a9cf41c"
+    },
+    {
+      "bytes": 9533,
+      "path": "corpus/cop-decision-bc-14-12-2019/versions/2019/units.jsonl",
+      "role": "units",
+      "sha256": "1ddec5873dd23fc3b9d4c7a0a75bb4b792fc4cdd1c41d08615cb7c97b2054001"
+    }
+  ],
+  "instrument_id": "cop-decision-bc-14-12-2019",
+  "primary_text": "text/en.txt",
+  "source_ids": [
+    "unep-chw-cop14-bc-14-12-en"
+  ]
+}

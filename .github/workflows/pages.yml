@@ -1,0 +1,56 @@
+name: Publish atlas
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "catalog/**"
+      - "corpus/**"
+      - "schema/**"
+      - "sources/**"
+      - "site/**"
+      - "tools/**"
+      - "views/**"
+      - "INDEX.md"
+      - "EXAMPLES.md"
+      - "Makefile"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install validation dependencies
+        run: pip install -r requirements-tools.txt
+      - name: Rebuild the corpus, the index, the views and the atlas
+        run: python3 tools/build.py
+      - name: Refuse a build that does not match the committed artefacts
+        run: python3 tools/build.py --check
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

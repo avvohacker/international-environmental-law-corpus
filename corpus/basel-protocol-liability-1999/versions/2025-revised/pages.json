@@ -1,0 +1,126 @@
+{
+  "instrument_id": "basel-protocol-liability-1999",
+  "language": "en",
+  "page_count": 95,
+  "pages": [
+    {
+      "char_end": 1750,
+      "char_start": 0,
+      "page": 75,
+      "printed": "73"
+    },
+    {
+      "char_end": 3682,
+      "char_start": 1751,
+      "page": 76,
+      "printed": "74"
+    },
+    {
+      "char_end": 5964,
+      "char_start": 3683,
+      "page": 77,
+      "printed": "75"
+    },
+    {
+      "char_end": 8592,
+      "char_start": 5965,
+      "page": 78,
+      "printed": "76"
+    },
+    {
+      "char_end": 10775,
+      "char_start": 8593,
+      "page": 79,
+      "printed": "77"
+    },
+    {
+      "char_end": 13355,
+      "char_start": 10776,
+      "page": 80,
+      "printed": "78"
+    },
+    {
+      "char_end": 15095,
+      "char_start": 13356,
+      "page": 81,
+      "printed": "79"
+    },
+    {
+      "char_end": 16837,
+      "char_start": 15096,
+      "page": 82,
+      "printed": "80"
+    },
+    {
+      "char_end": 18952,
+      "char_start": 16838,
+      "page": 83,
+      "printed": "81"
+    },
+    {
+      "char_end": 20749,
+      "char_start": 18953,
+      "page": 84,
+      "printed": "82"
+    },
+    {
+      "char_end": 22116,
+      "char_start": 20750,
+      "page": 85,
+      "printed": "83"
+    },
+    {
+      "char_end": 24065,
+      "char_start": 22117,
+      "page": 86,
+      "printed": "84"
+    },
+    {
+      "char_end": 25986,
+      "char_start": 24066,
+      "page": 87,
+      "printed": "85"
+    },
+    {
+      "char_end": 27981,
+      "char_start": 25987,
+      "page": 88,
+      "printed": "86"
+    },
+    {
+      "char_end": 30275,
+      "char_start": 27982,
+      "page": 89,
+      "printed": "87"
+    },
+    {
+      "char_end": 32123,
+      "char_start": 30276,
+      "page": 90,
+      "printed": "88"
+    },
+    {
+      "char_end": 32519,
+      "char_start": 32124,
+      "page": 91,
+      "printed": "89"
+    },
+    {
+      "char_end": 32879,
+      "char_start": 32520,
+      "page": 92,
+      "printed": "90"
+    },
+    {
+      "char_end": 34165,
+      "char_start": 32880,
+      "page": 93,
+      "printed": "91"
+    }
+  ],
+  "source_id": "unep-chw-convtext-2025-en",
+  "source_sha256": "5359f3c31ec537e5afcd28273d7441d710f65ff4b36f4accd74ee7a59d98b75b",
+  "text_sha256": "aa3ed66fd0ad9b603138a6b53008e1ccc2bf6e1747b581c67def53619275e691",
+  "tool": "pypdf 6.1.1",
+  "version_id": "2025-revised"
+}
