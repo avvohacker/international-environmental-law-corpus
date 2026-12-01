@@ -31,10 +31,7 @@
 
 A citation names the instrument, the unit, the version, the language, the official page and the hash of the reference text it was read from:
 
-```text
-```
-
-`python3 tools/cite.py basel-ban-amendment-1995 --label "<label>"` prints this block for any unit.
+No unit is stored for this instrument, so there is no citation to print here.
 
 ## Text
 

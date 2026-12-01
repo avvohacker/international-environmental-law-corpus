@@ -21,12 +21,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import corpuslib as lib  # noqa: E402
 
 
-def build_units(root: Path, instrument: dict, version: dict):
-    text, page_map = lib.read_version(root, instrument, version)
-    units, report = lib.segment(text, page_map, instrument, version)
-    return units, report
-
-
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("instrument")
@@ -39,7 +33,8 @@ def main(argv=None) -> int:
     root = lib.corpus_root(args.root)
     instrument = lib.instrument_by_id(root, args.instrument)
     version = lib.version_of(instrument, args.version)
-    units, report = build_units(root, instrument, version)
+    text, page_map = lib.read_version(root, instrument, version)
+    units, report = lib.segment(text, page_map, instrument, version)
     payload = lib.jsonl_text(units)
     path = lib.units_path(root, instrument, version)
 
@@ -54,7 +49,7 @@ def main(argv=None) -> int:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(payload, encoding="utf-8")
     print(f"wrote {lib.rel(root, path)}: {len(units)} units "
-          f"({report['articles']} articles, {report['paragraphs']} paragraphs, "
+          f"({report['paragraphs']} paragraphs, "
           f"{report['annexes']} annexes, {report['annex_entries']} annex points)")
     return 0
 

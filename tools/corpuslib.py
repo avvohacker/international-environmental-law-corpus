@@ -14,6 +14,7 @@ The rules this module implements are the project's fidelity rules:
 
 from __future__ import annotations
 
+import bisect
 import hashlib
 import json
 import os
@@ -143,6 +144,15 @@ def units_path(root, instrument: dict, version: dict) -> Path:
     return version_dir(root, instrument, version) / "units.jsonl"
 
 
+def version_files(root, instrument: dict, version: dict):
+    """The three files of one version, with the role each plays."""
+    return [
+        ("text", text_path(root, instrument, version)),
+        ("pages", pages_path(root, instrument, version)),
+        ("units", units_path(root, instrument, version)),
+    ]
+
+
 def read_version(root, instrument: dict, version: dict):
     """Return (text, pages) for a version, where pages maps offsets to source pages."""
     language = (version.get("languages") or ["en"])[0]
@@ -204,18 +214,14 @@ def _heading_matches(text: str, pattern: str, start: int, end: int):
     return matches
 
 
-def _page_lookup(page_map: dict):
+def page_at(page_map: dict, offset: int):
+    """The page span that carries a character offset, by bisect over the map."""
     spans = page_map.get("pages") or []
-
-    def page_at(offset: int):
-        for span in spans:
-            if span["char_start"] <= offset < span["char_end"]:
-                return span
-        if spans and offset >= spans[-1]["char_end"]:
-            return spans[-1]
-        return spans[0] if spans else None
-
-    return page_at
+    if not spans:
+        return None
+    starts = [span["char_start"] for span in spans]
+    index = bisect.bisect_right(starts, offset) - 1
+    return spans[max(0, min(index, len(spans) - 1))]
 
 
 def _trim_span(text: str, start: int, end: int):
@@ -252,13 +258,6 @@ def _resolve_references(units):
         unit["references"] = resolved
 
 
-def entry_match_groups(match, code: str):
-    """The named groups of an entry match, with the code normalised."""
-    groups = {name: (value or "") for name, value in match.groupdict().items()}
-    groups["code"] = code
-    return groups
-
-
 def segment(text: str, page_map: dict, instrument: dict, version: dict):
     """Turn a reference text into units, deterministically and without judgement.
 
@@ -270,7 +269,8 @@ def segment(text: str, page_map: dict, instrument: dict, version: dict):
     if mode not in {"treaty", "numbered"}:
         raise ValueError(f"unknown segmentation mode: {mode!r}")
 
-    page_at = _page_lookup(page_map)
+    def page_for(offset: int):
+        return page_at(page_map, offset)
     source_id = version.get("source_id")
     sources = {source["id"]: source for source in instrument.get("sources", [])}
     source = sources[source_id]
@@ -287,8 +287,8 @@ def segment(text: str, page_map: dict, instrument: dict, version: dict):
         if start >= end:
             return None
         span_text = text[start:end]
-        page_start = page_at(start)
-        page_end = page_at(end - 1)
+        page_start = page_for(start)
+        page_end = page_for(end - 1)
         unit_id = unit_id_for(instrument["id"], version_id, suffix)
         anchor = slugify(label)
         locator = {
@@ -337,7 +337,6 @@ def segment(text: str, page_map: dict, instrument: dict, version: dict):
             emit(f"p{number}", "paragraph", f"{prefix}, paragraph {number}",
                  offset, end, heading=None)
             report["paragraphs"] += 1
-        report["articles"] = report["paragraphs"]
         _resolve_references(units)
         return units, report
 
@@ -435,7 +434,8 @@ def segment(text: str, page_map: dict, instrument: dict, version: dict):
         for e_index, (e_offset, e_match, code) in enumerate(entries):
             e_end = (entries[e_index + 1][0]
                      if e_index + 1 < len(entries) else region_end)
-            groups = entry_match_groups(e_match, code)
+            groups = {name: (value or "") for name, value in e_match.groupdict().items()}
+            groups["code"] = code
             row = [template.format(**groups)
                    for template in entry_spec.get("row", ["{code}"])]
             table = {
@@ -459,45 +459,6 @@ def segment(text: str, page_map: dict, instrument: dict, version: dict):
 # --------------------------------------------------------------------------
 # Citations
 # --------------------------------------------------------------------------
-
-def citation(root, instrument_id: str, unit_id: str) -> dict:
-    """Assemble everything a verifiable citation of one unit must state."""
-    instrument = instrument_by_id(root, instrument_id)
-    unit = None
-    version = None
-    for candidate in instrument.get("versions", []):
-        path = units_path(root, instrument, candidate)
-        if not path.exists():
-            continue
-        for row in path.read_text(encoding="utf-8").splitlines():
-            if not row.strip():
-                continue
-            record = json.loads(row)
-            if record["unit_id"] == unit_id:
-                unit, version = record, candidate
-                break
-        if unit:
-            break
-    if unit is None:
-        raise KeyError(f"unknown unit: {unit_id}")
-    text = text_path(root, instrument, version, unit["language"]).read_text(encoding="utf-8")
-    return {
-        "instrument_id": instrument["id"],
-        "instrument_title": instrument["title"]["official"],
-        "instrument_short": instrument["title"].get("short", instrument["title"]["official"]),
-        "version_id": version["id"],
-        "version_label": version.get("label", version["id"]),
-        "language": unit["language"],
-        "label": unit["label"],
-        "unit_id": unit["unit_id"],
-        "text": unit["text"],
-        "locator": unit["locator"],
-        "source_url": unit["source_url"],
-        "source_publisher": source_by_id(instrument, unit["source_id"]).get("publisher", ""),
-        "text_sha256": sha256_text(text),
-        "verified_on": instrument["dates"]["verified_on"],
-    }
-
 
 def citation_path_free(instrument: dict, version: dict, unit: dict, text_sha256: str = "") -> dict:
     """A citation payload assembled from objects already in memory."""
