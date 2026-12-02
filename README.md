@@ -3,6 +3,21 @@ Citable corpus of international environmental law, designed to organise treaties
 
 ---
 
+## Scope today
+
+Today the corpus covers one family: the **Basel Convention** on the control of
+transboundary movements of hazardous wastes and their disposal — the Convention
+and its annexes, the Liability and Compensation Protocol, the Ban Amendment and
+two decisions of the Conference of the Parties. It is a complete pathway through
+the four steps below, not a coverage of international environmental law.
+
+[`ROADMAP.md`](ROADMAP.md) says what comes next and in what order: the rest of the
+chemicals and waste cluster (Rotterdam, Stockholm, Minamata), the Rio conventions
+(UNFCCC and Paris, CBD with its protocols, UNCCD), species and sites (CITES,
+Ramsar, CMS, World Heritage), the regional layer (UNECE and the regional seas), the
+new instruments (BBNJ, plastics), and the decision layer — each with the method
+that decides when an instrument counts as covered.
+
 ## What is here
 
 One record per instrument, one unit per addressable passage, one locator per unit back to the official
@@ -10,10 +25,12 @@ page. The first complete pathway is the Basel Convention family: the Convention 
 the Liability and Compensation Protocol, the Ban Amendment, and two decisions of the Conference of the
 Parties (plastic waste, 2019; Annex IV, 2025).
 
-The atlas also carries a [world map of the Parties to the Convention](site/map.html), drawn from the
-Secretariat's own party table (`UNEP/CHW.17/INF/5`, as at 20 January 2025) and from Natural Earth
-boundaries: 191 Parties and 2 signatories, with every entry the map cannot draw at 1:110m listed beside
-it rather than dropped.
+The atlas also carries [world maps of the Parties](site/map.html) to the three conventions of the
+chemicals and waste cluster, drawn from the Secretariat's own party table (`UNEP/CHW.17/INF/5`, as at
+20 January 2025) and from Natural Earth boundaries: Basel 191 Parties and 2 signatories, Rotterdam 166,
+Stockholm 186 — with every entry the map cannot draw at 1:110m listed beside it rather than dropped.
+For Rotterdam and Stockholm the corpus holds the party table, not the text: that distinction is stated
+on the page and in [`ROADMAP.md`](ROADMAP.md).
 
 Everything below is generated or checked from committed inputs. The corpus is the product; the index,
 the views and the atlas are views of it.
@@ -54,7 +71,8 @@ official page, the character span, the hash of the reference text and the date o
 ```
 catalog/instruments/*.json   one record per instrument: the source of truth
 catalog/acquisitions.json    every original acquired: URL, date, bytes, SHA-256, reuse conditions
-data/parties/                the party table, one CSV per instrument, extracted from the note
+data/parties/                one party table per instrument, extracted from the note and checked
+                             against that note's own totals
 data/natural-earth/          country polygons for the map (public domain)
 schema/                      JSON Schema for records, acquisitions and units
 corpus/<id>/manifest.json    the files of one instrument, with roles, sizes and hashes

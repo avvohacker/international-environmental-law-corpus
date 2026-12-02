@@ -103,11 +103,14 @@ class CorpusTest(unittest.TestCase):
 
     def test_the_map_lists_every_party_it_claims(self):
         import csv
-        rows = list(csv.DictReader((ROOT / "data" / "parties" / "basel-convention-1989.csv").open(encoding="utf-8")))
         page = (ROOT / "site" / "map.html").read_text(encoding="utf-8")
-        self.assertEqual(191, sum(1 for row in rows if row["status"] == "party"))
-        for row in rows:
-            self.assertIn(row["name"].replace("&", "&amp;").replace("'", "&#x27;"), page, row["name"])
+        totals = {"basel-convention-1989": 191, "rotterdam-convention-1998": 166,
+                  "stockholm-convention-2001": 186}
+        for instrument, total in totals.items():
+            rows = list(csv.DictReader((ROOT / "data" / "parties" / f"{instrument}.csv").open(encoding="utf-8")))
+            self.assertEqual(total, sum(1 for row in rows if row["status"] == "party"), instrument)
+            for row in rows:
+                self.assertIn(row["name"].replace("&", "&amp;").replace("'", "&#x27;"), page, row["name"])
 
     # F12 ------------------------------------------------------------------
     def test_the_build_is_byte_identical(self):

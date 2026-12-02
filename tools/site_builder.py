@@ -60,6 +60,8 @@ h3 { font-size: 1.05rem; margin: 26px 0 8px; }
 p.lede { font-size: 1.12rem; color: var(--ink-soft); max-width: 68ch; }
 .crumbs { font-size: 0.85rem; color: var(--ink-soft); margin-bottom: 18px; }
 .crumbs a { text-decoration: none; }
+.scope { border-left: 3px solid var(--accent); background: var(--accent-soft); padding: 12px 16px; margin: 18px 0 4px; max-width: 78ch; font-size: 0.92rem; color: var(--ink-soft); }
+.scope strong { color: var(--ink); }
 .stats { display: flex; flex-wrap: wrap; gap: 1px; background: var(--line); border: 1px solid var(--line); margin: 28px 0 8px; }
 .stat { background: #fff; padding: 16px 18px; flex: 1 1 150px; }
 .stat b { display: block; font-family: var(--serif); font-size: 1.8rem; line-height: 1.1; }
@@ -175,24 +177,26 @@ input.addEventListener("input", render);
 """
 
 
-def render_map(layout, geo, geo_sha: str, source) -> str:
-    rows = list(layout["drawn"].values()) + layout["undrawn"]
-    counts = map_builder.counts(rows)
+def render_map(entries, geo, geo_sha: str, source) -> str:
+    """One section per convention: its map, its counts, its undrawn entries."""
 
-    def table(entries, columns):
+    def table(rows, columns):
         head = "".join(f"<th>{label}</th>" for label in columns.values())
         body = "".join(
             "<tr>" + "".join(f"<td>{esc(row[key] or '—')}</td>" for key in columns) + "</tr>"
-            for row in entries)
+            for row in rows)
         return f'<table class="record"><tr>{head}</tr>{body}</table>'
 
-    undrawn = sorted(layout["undrawn"], key=lambda row: row["name"])
-    body = f"""<div class="wrap">
-<p class="crumbs"><a href="index.html">Corpus</a> / Map</p>
-<h1>Parties to the Basel Convention</h1>
-<p class="lede">A world map of the {counts['parties']} Parties and {counts['signatories']} signatories
-recorded in the Secretariat's note as at 20 January 2025. Hover a country for its status and the
-date of the depositary notification.</p>
+    sections = []
+    for entry in entries:
+        layout, counts = entry["layout"], entry["counts"]
+        rows = list(layout["drawn"].values()) + layout["undrawn"]
+        undrawn = sorted(layout["undrawn"], key=lambda row: row["name"])
+        drawn_block = f"""<p class="locator">{len(undrawn)} entries have no polygon at this scale and are
+not drawn; they are Parties (or signatories) all the same: {', '.join(esc(r['name']) for r in undrawn)}.</p>""" if undrawn else ""
+        sections.append(f"""<h2 id="{esc(entry['instrument'])}">{esc(entry['label'])}</h2>
+<p>{counts['parties']} Parties and {counts['signatories']} signatories. Hover a country for its status
+and the date of the depositary notification.</p>
 
 <div class="legend">
   <span><i style="background:{map_builder.PARTY_FILL}"></i> Party — {counts['parties']}</span>
@@ -201,20 +205,29 @@ date of the depositary notification.</p>
 </div>
 
 {map_builder.svg(layout, geo)}
+{drawn_block}
+<details class="cite"><summary>Every entry in the note ({len(rows)})</summary>
+{table(sorted(rows, key=lambda row: row["name"]),
+       {"name": "Name", "status": "Status", "act": "Act", "date": "Date"})}
+</details>""")
+
+    body = f"""<div class="wrap">
+<p class="crumbs"><a href="index.html">Corpus</a> / Map</p>
+<h1>Parties to the three conventions</h1>
+<p class="lede">The depositary table behind the chemicals and waste cluster, as the Secretariat published
+it: {sum(entry['counts']['parties'] for entry in entries)} party entries across the Basel, Rotterdam and
+Stockholm conventions, each with the date of its depositary notification, as at 20 January 2025.</p>
+
+<p class="scope">The corpus holds the <strong>text</strong> of the Basel Convention; for Rotterdam and
+Stockholm this is the party table only, and their texts are the next entries in the
+<a href="{REPO}/blob/main/ROADMAP.md">roadmap</a>.</p>
+
+{''.join(sections)}
 
 <p class="locator">Source: {esc(source['publisher'])} — <a href="{esc(source['url'])}">UNEP/CHW.17/INF/5</a>,
 annex, as at 20 January 2025 (SHA-256 <code>{esc(source['sha256'])}</code>).
 Boundaries: Natural Earth 1:110m countries, public domain (SHA-256 <code>{esc(geo_sha)}</code>).
-The date is the depositary notification, not the date the Convention entered into force for that Party.</p>
-
-<h2>Not drawn at this scale</h2>
-<p>{len(undrawn)} entries have no polygon in the 1:110m dataset — small States and the European Union.
-They are parties (or signatories) all the same, and they are listed here rather than left off the record.</p>
-{table(undrawn, {"name": "Name", "status": "Status", "date": "Date"})}
-
-<h2>Every entry in the note</h2>
-{table(sorted(rows, key=lambda row: row["name"]),
-       {"name": "Name", "status": "Status", "act": "Act", "date": "Date"})}
+The date is the depositary notification, not the date the convention entered into force for that Party.</p>
 </div>"""
     return page("Map — International environmental law corpus", body)
 
@@ -300,6 +313,12 @@ def render_index(instruments, versions_units, stats) -> str:
 <p class="lede">A corpus of treaties, protocols, amendments and decisions of the conferences of the
 parties, cut into addressable units: an article, a paragraph, an annex point. Every unit is an exact
 slice of a committed reference text, and every unit carries the official page it was read from.</p>
+
+<p class="scope">Today the corpus covers one family, the <strong>Basel Convention</strong> on hazardous
+wastes: the Convention and its annexes, the Liability and Compensation Protocol, the Ban Amendment and
+two decisions of the Conference of the Parties. That is a complete pathway, not the whole field.
+The <a href="{REPO}/blob/main/ROADMAP.md">roadmap</a> says which instruments come next, in what order,
+and what documenting each of them requires.</p>
 
 <div class="stats">
   <div class="stat"><b>{stats['instruments']}</b><span>instruments</span></div>
