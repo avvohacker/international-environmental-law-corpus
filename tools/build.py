@@ -540,8 +540,15 @@ def generate(root: Path):
     findings.check("party table and map agree", drawn + undrawn == len(parties),
                    f"{len(parties)} entries: {counts_map['parties']} parties, "
                    f"{counts_map['signatories']} signatories; {drawn} drawn, {undrawn} declared not drawn")
+    names = {map_builder.normalise(row["name"]) for row in parties}
+    polygons = map_builder.index(geo)
+    dead = sorted(alias for alias in map_builder.ALIASES if alias not in names)
+    ghosts = sorted(alias for alias in map_builder.ALIASES.values() if alias not in polygons)
+    findings.check("the map's aliases resolve", not dead and not ghosts,
+                   f"{len(map_builder.ALIASES)} aliases, each naming a row and a polygon"
+                   if not (dead or ghosts) else f"dead {dead}, unknown {ghosts}")
     source = next(entry for entry in acquisitions if entry["id"] == "unep-chw-cop17-inf5-2025-en")
-    outputs[root / "site" / "map.html"] = site_builder.render_map(parties, geo, geo_sha, source)
+    outputs[root / "site" / "map.html"] = site_builder.render_map(layout, geo, geo_sha, source)
 
     map_note = (f'<p class="locator"><a href="map.html">Map of Parties</a> — '
                 f'{counts_map["parties"]} Parties and {counts_map["signatories"]} signatories '

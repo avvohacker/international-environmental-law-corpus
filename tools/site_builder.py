@@ -175,17 +175,18 @@ input.addEventListener("input", render);
 """
 
 
-def render_map(parties, geo, geo_sha: str, source) -> str:
-    layout = map_builder.state(parties, geo)
-    counts = map_builder.counts(parties)
-    drawn, undrawn = layout["drawn"], layout["undrawn"]
-    undrawn_rows = "".join(
-        f"<tr><td>{esc(row['name'])}</td><td>{esc(row['status'])}</td>"
-        f"<td>{esc(row['date'] or '—')}</td></tr>" for row in sorted(undrawn, key=lambda r: r["name"]))
-    party_rows = "".join(
-        f"<tr><td>{esc(row['name'])}</td><td>{esc(row['status'])}</td>"
-        f"<td>{esc(row['act'] or '—')}</td><td>{esc(row['date'] or '—')}</td></tr>"
-        for row in sorted(parties, key=lambda r: r["name"]))
+def render_map(layout, geo, geo_sha: str, source) -> str:
+    rows = list(layout["drawn"].values()) + layout["undrawn"]
+    counts = map_builder.counts(rows)
+
+    def table(entries, columns):
+        head = "".join(f"<th>{label}</th>" for label in columns.values())
+        body = "".join(
+            "<tr>" + "".join(f"<td>{esc(row[key] or '—')}</td>" for key in columns) + "</tr>"
+            for row in entries)
+        return f'<table class="record"><tr>{head}</tr>{body}</table>'
+
+    undrawn = sorted(layout["undrawn"], key=lambda row: row["name"])
     body = f"""<div class="wrap">
 <p class="crumbs"><a href="index.html">Corpus</a> / Map</p>
 <h1>Parties to the Basel Convention</h1>
@@ -194,12 +195,12 @@ recorded in the Secretariat's note as at 20 January 2025. Hover a country for it
 date of the depositary notification.</p>
 
 <div class="legend">
-  <span><i style="background:#14563c"></i> Party — {counts['parties']}</span>
-  <span><i style="background:#8a4b12"></i> Signatory — {counts['signatories']}</span>
-  <span><i style="background:#e6e2d6"></i> No recorded act</span>
+  <span><i style="background:{map_builder.PARTY_FILL}"></i> Party — {counts['parties']}</span>
+  <span><i style="background:{map_builder.SIGNATORY_FILL}"></i> Signed, never ratified — {counts['signatories']}</span>
+  <span><i style="background:{map_builder.BLANK_FILL}"></i> No recorded act</span>
 </div>
 
-{map_builder.svg(parties, geo)}
+{map_builder.svg(layout, geo)}
 
 <p class="locator">Source: {esc(source['publisher'])} — <a href="{esc(source['url'])}">UNEP/CHW.17/INF/5</a>,
 annex, as at 20 January 2025 (SHA-256 <code>{esc(source['sha256'])}</code>).
@@ -209,10 +210,11 @@ The date is the depositary notification, not the date the Convention entered int
 <h2>Not drawn at this scale</h2>
 <p>{len(undrawn)} entries have no polygon in the 1:110m dataset — small States and the European Union.
 They are parties (or signatories) all the same, and they are listed here rather than left off the record.</p>
-<table class="record"><tr><th>Name</th><th>Status</th><th>Date</th></tr>{undrawn_rows}</table>
+{table(undrawn, {"name": "Name", "status": "Status", "date": "Date"})}
 
 <h2>Every entry in the note</h2>
-<table class="record"><tr><th>Name</th><th>Status</th><th>Act</th><th>Date</th></tr>{party_rows}</table>
+{table(sorted(rows, key=lambda row: row["name"]),
+       {"name": "Name", "status": "Status", "act": "Act", "date": "Date"})}
 </div>"""
     return page("Map — International environmental law corpus", body)
 

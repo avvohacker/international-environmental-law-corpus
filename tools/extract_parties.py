@@ -152,7 +152,8 @@ def extract(root: Path):
     parties = sum(1 for row in recorded if row["status"] == "party")
     # The table's own total line reads 191 for the Basel column: that is the
     # count of Parties, and the two signatories are listed beside them.
-    assert parties == 191, f"the note's own total says 191 parties, parsed {parties}"
+    if parties != 191:
+        raise ValueError(f"the note's own total says 191 parties, parsed {parties}")
     return recorded
 
 
