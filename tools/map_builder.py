@@ -22,6 +22,13 @@ import unicodedata
 
 from pathlib import Path
 
+# The three conventions of UNEP/CHW.17/INF/5, in the note's own column order.
+INSTRUMENTS = (
+    ("basel-convention-1989", "Basel Convention (1989)"),
+    ("rotterdam-convention-1998", "Rotterdam Convention (1998)"),
+    ("stockholm-convention-2001", "Stockholm Convention (2001)"),
+)
+
 WIDTH, HEIGHT = 1000, 470
 LAT_TOP, LAT_BOTTOM = 84.0, -58.0
 
@@ -55,8 +62,8 @@ def normalise(name: str) -> str:
     return " ".join(re.sub(r"[^a-z0-9]+", " ", text).split())
 
 
-def load_parties(root: Path):
-    path = root / "data" / "parties" / "basel-convention-1989.csv"
+def load_parties(root: Path, instrument: str):
+    path = root / "data" / "parties" / f"{instrument}.csv"
     with path.open(encoding="utf-8") as handle:
         return list(csv.DictReader(handle))
 

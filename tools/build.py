@@ -531,27 +531,32 @@ def generate(root: Path):
     }
     outputs[root / "build" / "verification-report.json"] = lib.json_text(report)
 
-    parties = map_builder.load_parties(root)
     geo, geo_sha = map_builder.load_geo(root)
-    layout = map_builder.state(parties, geo)
-    counts_map = map_builder.counts(parties)
-    drawn = len(layout["drawn"])
-    undrawn = len(layout["undrawn"])
-    findings.check("party table and map agree", drawn + undrawn == len(parties),
-                   f"{len(parties)} entries: {counts_map['parties']} parties, "
-                   f"{counts_map['signatories']} signatories; {drawn} drawn, {undrawn} declared not drawn")
-    names = {map_builder.normalise(row["name"]) for row in parties}
     polygons = map_builder.index(geo)
+    entries, names = [], set()
+    for instrument, label in map_builder.INSTRUMENTS:
+        parties = map_builder.load_parties(root, instrument)
+        layout = map_builder.state(parties, geo)
+        counts_map = map_builder.counts(parties)
+        entries.append({"instrument": instrument, "label": label, "layout": layout,
+                        "counts": counts_map})
+        names |= {map_builder.normalise(row["name"]) for row in parties}
+        findings.check(f"party table and map agree: {label}",
+                       len(layout["drawn"]) + len(layout["undrawn"]) == len(parties),
+                       f"{len(parties)} entries: {counts_map['parties']} parties, "
+                       f"{counts_map['signatories']} signatories; {len(layout['drawn'])} drawn, "
+                       f"{len(layout['undrawn'])} declared not drawn")
     dead = sorted(alias for alias in map_builder.ALIASES if alias not in names)
     ghosts = sorted(alias for alias in map_builder.ALIASES.values() if alias not in polygons)
     findings.check("the map's aliases resolve", not dead and not ghosts,
                    f"{len(map_builder.ALIASES)} aliases, each naming a row and a polygon"
                    if not (dead or ghosts) else f"dead {dead}, unknown {ghosts}")
     source = next(entry for entry in acquisitions if entry["id"] == "unep-chw-cop17-inf5-2025-en")
-    outputs[root / "site" / "map.html"] = site_builder.render_map(layout, geo, geo_sha, source)
+    outputs[root / "site" / "map.html"] = site_builder.render_map(entries, geo, geo_sha, source)
 
+    basel = entries[0]["counts"]
     map_note = (f'<p class="locator"><a href="map.html">Map of Parties</a> — '
-                f'{counts_map["parties"]} Parties and {counts_map["signatories"]} signatories '
+                f'{basel["parties"]} Parties and {basel["signatories"]} signatories '
                 f'as at 20 January 2025.</p>')
     outputs.update(site_builder.render_site(
         root, instruments, versions_units, stats, titles,
