@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import csv
 import hashlib
+import html
 import json
 import re
 import unicodedata
@@ -24,27 +25,27 @@ from pathlib import Path
 WIDTH, HEIGHT = 1000, 470
 LAT_TOP, LAT_BOTTOM = 84.0, -58.0
 
+PARTY_FILL = "#14563c"      # in force for that State
+SIGNATORY_FILL = "#8aa891"  # signed, never ratified: between Party and nothing
+BLANK_FILL = "#e6e2d6"      # no recorded act in the note
+
 # The note names States as the depositary does; Natural Earth shortens them.
+# Only for names that have a polygon: a small State without one is listed on the
+# page, not aliased here (the build fails on an alias that names no polygon).
 ALIASES = {
     "bolivia plurinational state of": "bolivia",
     "democratic peoples republic of korea": "north korea",
-    "micronesia federated states of": "micronesia",
-    "saint kitts and nevis": "st kitts and nevis",
-    "saint lucia": "st lucia",
-    "saint vincent and the grenadines": "st vincent and the grenadines",
-    "united kingdom of great britain and northern ireland": "united kingdom",
-    "cabo verde": "cape verde",
     "iran islamic republic of": "iran",
     "lao peoples democratic republic": "laos",
     "republic of moldova": "moldova",
     "state of palestine": "palestine",
     "syrian arab republic": "syria",
     "turkiye": "turkey",
+    "united kingdom of great britain and northern ireland": "united kingdom",
     "united republic of tanzania": "tanzania",
     "venezuela bolivarian republic of": "venezuela",
     "viet nam": "vietnam",
 }
-NOT_DRAWN = {"european union"}
 
 
 def normalise(name: str) -> str:
@@ -66,16 +67,36 @@ def load_geo(root: Path):
     return json.loads(data), hashlib.sha256(data).hexdigest()
 
 
-def _index(features):
+def index(geo) -> dict:
     """normalised name -> feature, for the names Natural Earth carries."""
-    index = {}
-    for feature in features:
+    by_name = {}
+    for feature in geo["features"]:
         properties = feature["properties"]
+        # ADMIN is the short name; NAME_LONG carries the formal one the note
+        # uses for Russia, the Republic of Korea and Brunei Darussalam.
         for key in ("ADMIN", "NAME", "NAME_LONG"):
             value = properties.get(key)
             if value:
-                index.setdefault(normalise(value), feature)
-    return index
+                by_name.setdefault(normalise(value), feature)
+    return by_name
+
+
+def state(parties, geo) -> dict:
+    """The polygons this table draws, and the entries that have none.
+
+    `drawn` is keyed by the polygon's identity, so two rows claiming the same
+    country cannot quietly collapse into one: the build counts them.
+    """
+    by_name = index(geo)
+    drawn, undrawn = {}, []
+    for row in parties:
+        key = normalise(row["name"])
+        feature = by_name.get(ALIASES.get(key, key))
+        if feature is None:
+            undrawn.append(row)
+        else:
+            drawn[id(feature)] = row
+    return {"drawn": drawn, "undrawn": undrawn}
 
 
 def _project(lon: float, lat: float):
@@ -97,48 +118,25 @@ def _path(geometry) -> str:
     return "".join(parts)
 
 
-def state(parties, geo):
-    """What the map draws, what it cannot, and the counts both agree on."""
-    index = _index(geo["features"])
-    by_name = {}
-    for row in parties:
-        key = normalise(row["name"])
-        by_name[ALIASES.get(key, key)] = row
-
-    drawn, undrawn = {}, []
-    for key, row in by_name.items():
-        if key in index:
-            drawn[row["name"]] = (index[key], row)
-        else:
-            undrawn.append(row)
-    return {"drawn": drawn, "undrawn": undrawn, "index": index}
-
-
-def svg(parties, geo) -> str:
-    layout = state(parties, geo)
+def svg(layout, geo) -> str:
     drawn = layout["drawn"]
-    labels = {}
-    for feature in geo["features"]:
-        name = feature["properties"].get("ADMIN") or feature["properties"].get("NAME")
-        labels[id(feature)] = name
-
     shapes = []
     for feature in geo["features"]:
-        name = labels[id(feature)]
-        row = next((r for r in drawn.values() if r[0] is feature), None)
-        if row:
-            fill = "#14563c" if row[1]["status"] == "party" else "#8a4b12"
-            detail = "Party" if row[1]["status"] == "party" else "Signatory"
-            if row[1]["date"]:
-                detail += f", {row[1]['date']}"
-            title = f"{row[1]['name']} — {detail}"
-        else:
-            fill = "#e6e2d6"
+        name = feature["properties"].get("ADMIN") or feature["properties"].get("NAME")
+        row = drawn.get(id(feature))
+        if row is None:
+            fill = BLANK_FILL
             title = f"{name} — no recorded act in the note"
+        elif row["status"] == "party":
+            fill = PARTY_FILL
+            title = f"{row['name']} — Party" + (f", {row['date']}" if row["date"] else "")
+        else:
+            fill = SIGNATORY_FILL
+            title = f"{row['name']} — signed, not yet a Party"
         path = _path(feature["geometry"])
         if path:
-            shapes.append(f'<path d="{path}" fill="{fill}" data-name="{name}">'
-                          f"<title>{title}</title></path>")
+            shapes.append(f'<path d="{path}" fill="{fill}" data-name="{html.escape(name)}">'
+                          f"<title>{html.escape(title)}</title></path>")
     return (f'<svg class="world" viewBox="0 0 {WIDTH} {HEIGHT}" role="img" '
             f'aria-label="Parties to the Basel Convention, as at 20 January 2025">'
             + "".join(shapes) + "</svg>")
