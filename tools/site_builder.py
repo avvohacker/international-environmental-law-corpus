@@ -50,7 +50,7 @@ header.site {
 header.site .wrap { display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: baseline; justify-content: space-between; padding-top: 22px; padding-bottom: 18px; }
 .brand { font-family: var(--serif); font-size: 1.35rem; letter-spacing: -0.01em; margin: 0; }
 .brand a { color: var(--ink); text-decoration: none; }
-nav.site { display: flex; gap: 18px; font-size: 0.9rem; }
+nav.site { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 0.9rem; }
 nav.site a { text-decoration: none; color: var(--ink-soft); }
 nav.site a:hover, nav.site a[aria-current="page"] { color: var(--accent); }
 main { overflow-wrap: anywhere; padding: 40px 0 72px; }
