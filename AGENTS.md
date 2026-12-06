@@ -74,6 +74,8 @@ python3 tools/cite.py <id> --label "<label>"
 
 ## Git and publication
 
+* The sole author for every commit is `Avvohacker <avvohacker@gmail.com>`.
+
 * Check before every commit: `git log -1 --format='%an <%ae>%n%b'` must name that
   author and carry no footer and no `Co-authored-by` trailer.
 * **Do not rewrite history.** No amend, no rebase, no force-push, no history
